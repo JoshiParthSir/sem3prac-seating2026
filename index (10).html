@@ -1,0 +1,530 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><meta name="theme-color" content="#0B2A5B"><title>Seating Arrangement · Practical Exam Dec 2026 | LJCCA</title><link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&family=Noto+Sans+Devanagari:wght@400;600;700&family=Noto+Sans+Gujarati:wght@400;600;700&display=swap" rel="stylesheet">
+<style>:root{--navy:#0B2A5B;--navy2:#123C7C;--blue:#0068B3;--saffron:#F59E0B;--orange:#F97316;--ink:#14213D;--mut:#5B6785;--bg:#EEF2F9;--card:#fff;--line:#DCE3F0;--ok:#10B981}*{box-sizing:border-box;margin:0;padding:0;-webkit-tap-highlight-color:transparent}html{-webkit-text-size-adjust:100%}body{font-family:'Poppins',system-ui,-apple-system,'Segoe UI',Roboto,Arial,sans-serif;background:var(--bg);color:var(--ink);min-height:100vh;display:flex;flex-direction:column;overflow-x:hidden;line-height:1.45}b,strong{font-weight:700}.topbar{background:#fff;border-bottom:3px solid var(--saffron);padding:10px 16px}.topbar .in{max-width:980px;margin:0 auto;display:flex;align-items:center;justify-content:space-between;gap:12px}.topbar img{height:58px;width:auto;display:block;animation:pop .8s cubic-bezier(.2,1.3,.4,1)}.topbar .sc{text-align:right;font-size:12.5px;color:var(--mut);line-height:1.35}.topbar .sc b{display:block;color:var(--blue);font-size:15px}.hero{background:linear-gradient(135deg,var(--navy) 0%,var(--navy2) 60%,#1B4E9B 100%);color:#fff;padding:26px 18px 78px;position:relative;overflow:hidden;text-align:center}.hero:before,.hero:after{content:"";position:absolute;border-radius:50%;background:rgba(255,255,255,.06)}.hero:before{width:320px;height:320px;right:-120px;top:-170px}.hero:after{width:200px;height:200px;left:-90px;bottom:-120px}.hero h1{position:relative;font-size:clamp(23px,6vw,36px);font-weight:800;line-height:1.15;animation:rise .6s ease}.hero h1 span{display:inline-block;color:#FBBF24}.hero p{position:relative;margin-top:8px;font-size:clamp(12.5px,3.4vw,15px);opacity:.88;animation:rise .8s ease}main{max-width:980px;width:100%;margin:-54px auto 0;padding:0 14px 28px;position:relative;z-index:2;flex:1}.search{background:var(--card);border-radius:20px;padding:20px;box-shadow:0 14px 40px rgba(11,42,91,.15);animation:rise .6s ease}.search label{font-weight:600;font-size:15px;display:block;margin-bottom:10px;text-align:center}.row{display:flex;gap:10px}.search input{flex:1;min-width:0;width:100%;font:700 21px 'Poppins',sans-serif;letter-spacing:2px;text-align:center;padding:13px 12px;border:2px solid var(--line);border-radius:14px;outline:none;transition:.2s;color:var(--navy);background:#FAFBFF}.search input::placeholder{color:#B4BED2;letter-spacing:1px;font-weight:500;font-size:17px}.search input:focus{border-color:var(--saffron);box-shadow:0 0 0 4px rgba(245,158,11,.18);background:#fff}.search button{font:700 16px 'Poppins',sans-serif;padding:13px 24px;border:0;border-radius:14px;background:linear-gradient(135deg,var(--saffron),var(--orange));color:#fff;cursor:pointer;box-shadow:0 8px 18px rgba(245,158,11,.35);transition:.15s;white-space:nowrap}.search button:active{transform:scale(.97)}.search button:disabled{opacity:.75;cursor:wait}.hint{color:var(--mut);font-size:12.5px;margin-top:10px;text-align:center}.msg{margin-top:14px;padding:12px 14px;border-radius:12px;background:#FEF2F2;color:#B91C1C;font-size:14px;display:none;text-align:center}.msg.show{display:block;animation:shake .4s}.stat{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin:16px auto 0;max-width:640px}.stat div{background:var(--card);border-radius:14px;padding:10px 6px;text-align:center;box-shadow:0 4px 12px rgba(11,42,91,.06)}.stat b{display:block;font-size:20px;color:var(--navy);line-height:1.2}.stat small{font-size:11px;color:var(--mut);display:block;line-height:1.25}#result{display:none;margin-top:18px}#result.show{display:block}.who{background:var(--card);border-radius:18px;padding:14px 16px;display:flex;align-items:center;gap:14px;box-shadow:0 6px 20px rgba(11,42,91,.08);animation:rise .5s ease}.avatar{width:50px;height:50px;border-radius:50%;background:linear-gradient(135deg,var(--navy),#2563EB);color:#fff;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:19px;flex:0 0 auto}.who .nm{flex:1;min-width:0}.who h2{font-size:17px;font-weight:700;line-height:1.25;word-break:break-word}.who small{color:var(--mut);font-size:12.5px;white-space:nowrap}.who .cnt{text-align:center;background:#FFF7E6;border-radius:12px;padding:6px 12px;color:#B45309;font-weight:800;font-size:22px;line-height:1.05;flex:0 0 auto}.who .cnt small{display:block;font-size:10px;color:#B45309;font-weight:600;letter-spacing:.5px}.sec{font-weight:700;font-size:15px;margin:20px 2px 10px;color:var(--navy);display:flex;align-items:center;gap:8px}.sec:before{content:"";width:5px;height:18px;border-radius:3px;background:var(--saffron);flex:0 0 auto}.sec small{margin-left:auto;font-weight:500;font-size:12px;color:var(--mut)}.exams{display:flex;gap:12px;overflow-x:auto;padding:10px 4px 14px;scroll-snap-type:x mandatory;-webkit-overflow-scrolling:touch;scroll-padding:0 4px}.exams::-webkit-scrollbar{height:6px}.exams::-webkit-scrollbar-thumb{background:#C7D2E8;border-radius:3px}.ex{scroll-snap-align:start;flex:0 0 186px;background:var(--card);border-radius:16px;padding:12px 14px;border:2px solid transparent;cursor:pointer;box-shadow:0 4px 14px rgba(11,42,91,.07);transition:transform .2s,border-color .2s,box-shadow .2s;position:relative;opacity:0;animation:rise .45s ease forwards;display:flex;flex-direction:column}.ex:active{transform:scale(.98)}.ex.sel{border-color:var(--saffron);box-shadow:0 10px 24px rgba(245,158,11,.25)}.ex.past{opacity:.55!important}.ex .dt{display:flex;align-items:baseline;gap:6px}.ex .dd{font-size:28px;font-weight:800;color:var(--navy);line-height:1}.ex .mm{font-size:12.5px;font-weight:700;color:var(--navy)}.ex .dy{font-size:12px;color:var(--mut);margin-left:auto}.pill{display:inline-block;font-size:10.5px;font-weight:600;padding:1px 9px;border-radius:20px;line-height:1.7;align-self:flex-start;margin-top:6px}.pill.M{background:#E0F2FE;color:#0369A1}.pill.E{background:#EDE9FE;color:#6D28D9}.ex .cc{font-weight:700;margin-top:6px;font-size:15px}.ex .ct{font-size:11.5px;color:var(--mut);line-height:1.35;height:31px;overflow:hidden;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical}.ex .seat{display:grid;grid-template-columns:repeat(3,1fr);margin-top:auto;padding-top:8px;border-top:1px dashed var(--line);font-size:10.5px;color:var(--mut);text-align:center;text-transform:uppercase;font-weight:600}.ex .seat b{display:block;font-size:19px;color:var(--ink);text-transform:none}.ex .seat span:last-child b{color:var(--orange)}.tag{position:absolute;top:-9px;right:10px;font-size:9.5px;font-weight:700;padding:2px 8px;border-radius:10px;background:var(--ok);color:#fff}.tag.done{background:#94A3B8}.swipe{font-size:11.5px;color:var(--mut);text-align:center;margin-top:-4px}.map{background:var(--card);border-radius:20px;box-shadow:0 10px 30px rgba(11,42,91,.10);padding:16px 0 4px}.loc{display:flex;gap:10px;align-items:flex-start;background:#FFF7E6;border:1px solid #FDE3B0;border-radius:12px;padding:10px 12px;margin-bottom:12px;font-size:13px;color:#7C4A03;text-align:left}.loc span{font-size:20px;line-height:1}.loc b{color:#92400E}.panel{padding:0 14px 16px}.chips{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-bottom:12px}.chip{background:var(--bg);border-radius:12px;padding:8px 4px;text-align:center}.chip small{display:block;font-size:10.5px;color:var(--mut);font-weight:600;text-transform:uppercase;letter-spacing:.5px}.chip b{display:block;font-size:24px;color:var(--navy);font-weight:800;line-height:1.15}.chip.hl{background:linear-gradient(135deg,var(--saffron),var(--orange))}.chip.hl small,.chip.hl b{color:#fff}.full{font-size:12.5px;color:var(--mut);margin-bottom:10px;text-align:center}.full b{color:var(--ink)}.mapbar{display:flex;justify-content:space-between;align-items:center;margin-bottom:6px;gap:8px}.mapbar span{font-size:12px;color:var(--mut)}.mapbar .tg{display:flex;gap:6px}.svgwrap.d3{perspective:1100px;perspective-origin:50% 20%;overflow:hidden}.svgwrap.d3 svg{transform-origin:50% 55%;transition:transform 1.1s cubic-bezier(.3,.9,.3,1),width .35s ease;transform:rotateX(0deg)}.svgwrap.d3.tilt svg{transform:rotateX(40deg) scale(.98) translateY(-2%)}.svgwrap.d3.tilt{background:radial-gradient(ellipse at 50% 30%,#FFFFFF,#E6ECF7)}.svgwrap.d3.zoom{overflow:auto}.g3{width:100%;border-radius:14px;overflow:hidden;border:1px solid var(--line);background:#E9EFF8;position:relative;min-height:120px}.g3 canvas{display:block;width:100%!important;height:auto!important;touch-action:pan-y}.g3:empty:after{content:'Loading 3D…';position:absolute;inset:0;display:flex;align-items:center;justify-content:center;color:var(--mut);font-size:13px}#panel.m3 .svgwrap{display:none}#toast{position:fixed;left:50%;bottom:22px;transform:translate(-50%,30px);background:#0B2A5B;color:#fff;font-size:13px;padding:10px 16px;border-radius:12px;box-shadow:0 8px 24px rgba(0,0,0,.25);opacity:0;transition:.3s;z-index:99;max-width:90vw;text-align:center;pointer-events:none}#toast.show{opacity:1;transform:translate(-50%,0)}#panel:not(.m3) .g3{display:none}@media (min-width:760px){.g3{max-width:680px;margin-left:auto;margin-right:auto}}.svgwrap{width:100%;overflow:auto;border-radius:14px;background:linear-gradient(#F8FAFF,#F1F5FC);border:1px solid var(--line);scroll-behavior:smooth}.svgwrap svg{display:block;width:100%;height:auto;transition:width .35s ease}.svgwrap.zoom svg{width:200%}.svgwrap.floor svg{max-width:520px;margin:0 auto}.bench{opacity:0;animation:fadeIn .35s ease forwards;transform-box:fill-box;transform-origin:center}.legend{display:flex;gap:14px;flex-wrap:wrap;justify-content:center;font-size:11.5px;color:var(--mut);margin-top:8px}.legend span{display:flex;align-items:center;gap:5px}.legend em{width:15px;height:10px;border-radius:3px;display:inline-block}.steps{margin-top:12px;display:grid;gap:8px}.step{display:grid;grid-template-columns:26px 1fr;gap:10px;align-items:start;font-size:14px;opacity:0;animation:rise .4s ease forwards;text-align:left}.step i{width:26px;height:26px;border-radius:50%;background:var(--navy);color:#fff;font-style:normal;font-weight:700;font-size:13px;display:flex;align-items:center;justify-content:center}.step div{padding-top:2px}.btns{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:12px}.btn2{font:600 13px 'Poppins',sans-serif;padding:10px 8px;border-radius:12px;border:2px solid var(--navy);background:#fff;color:var(--navy);cursor:pointer;text-align:center}.btn2.solid{background:var(--navy);color:#fff}.note{font-size:12px;color:var(--mut);margin-top:16px;line-height:1.55;text-align:center;background:var(--card);border-radius:14px;padding:12px 14px}.printall{display:block;margin:14px auto 0}footer{background:var(--navy);color:#fff;text-align:center;padding:18px 14px calc(18px + env(safe-area-inset-bottom));font-size:13px;line-height:1.65}footer b{color:#FBBF24;white-space:nowrap}@keyframes rise{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}@keyframes fadeIn{from{opacity:0;transform:scale(.5)}to{opacity:1;transform:none}}@keyframes pop{from{transform:scale(.6);opacity:0}to{transform:none;opacity:1}}@keyframes shake{0%,100%{transform:none}25%{transform:translateX(-6px)}75%{transform:translateX(6px)}}@media (max-width:600px){.ex{flex:0 0 168px;padding:11px 12px}.ex .dd{font-size:25px}.map{padding-top:14px}.topbar{padding:8px 12px}.topbar .in{justify-content:center}.topbar img{height:48px}.topbar .sc{display:none}.hero{padding:20px 14px 72px}.hero h1 span{display:block}main{padding:0 12px 24px}.search{padding:16px}.row{flex-direction:column}.search button{width:100%}.stat{gap:6px}.stat div{padding:8px 2px}.stat b{font-size:16px}.stat small{font-size:9.5px}.head{grid-template-columns:52px 1fr auto 16px;gap:10px;padding:11px 12px}.date .d{font-size:20px}.st b{font-size:22px}.panel{padding:0 12px 14px}.chip b{font-size:22px}}@media (min-width:760px){.svgwrap.zoom svg{width:150%}.svgwrap,.legend,.steps,.btns,.mapbar,.chips{max-width:680px;margin-left:auto;margin-right:auto}}.rcard{display:flex;align-items:center;gap:12px;background:linear-gradient(135deg,#FFF7E6,#FFEFD5);border:1.5px solid #FBBF24;border-radius:16px;padding:12px 14px;margin-top:14px;cursor:pointer;animation:rise .6s ease}.rcard .ic{font-size:28px;line-height:1}.rcard .tx{flex:1;min-width:0}.rcard b{display:block;color:#92400E;font-size:15px}.rcard small{display:block;color:#7C4A03;font-size:12px;line-height:1.35}.rcard .lis{width:40px;height:40px;border-radius:50%;border:0;background:#0B2A5B;color:#fff;font-size:18px;flex:0 0 auto;cursor:pointer;box-shadow:0 4px 10px rgba(11,42,91,.3);animation:pulse 1.8s infinite}@keyframes pulse{0%,100%{transform:scale(1)}50%{transform:scale(1.08)}}.rcard .go{background:var(--orange);color:#fff;font-weight:700;font-size:12.5px;border-radius:10px;padding:8px 10px;white-space:nowrap}.rcard.done{background:#ECFDF5;border-color:#6EE7B7}.rcard.done b{color:#047857}.rcard.done small{color:#065F46}.rcard.done .go{background:#10B981}#rmodal{position:fixed;inset:0;background:rgba(11,42,91,.55);z-index:90;display:none;align-items:flex-end;justify-content:center;backdrop-filter:blur(3px)}#rmodal.show{display:flex}.rbox{background:#fff;width:100%;max-width:640px;max-height:92vh;border-radius:22px 22px 0 0;display:flex;flex-direction:column;animation:slideup .35s ease;overflow:hidden}@media(min-width:700px){#rmodal{align-items:center}.rbox{border-radius:22px}}@keyframes slideup{from{transform:translateY(60px);opacity:0}to{transform:none;opacity:1}}.rhead{background:linear-gradient(135deg,var(--navy),#1B4E9B);color:#fff;padding:16px 18px 12px;position:relative}.rhead h3{font-size:18px;font-weight:800;line-height:1.25;padding-right:34px}.rhead p{font-size:12.5px;opacity:.85;margin-top:2px}.rx{position:absolute;right:12px;top:12px;width:32px;height:32px;border-radius:50%;border:0;background:rgba(255,255,255,.18);color:#fff;font-size:18px;cursor:pointer}.rtabs{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;margin-top:12px}.rtabs button{font:600 14px 'Poppins','Noto Sans Devanagari','Noto Sans Gujarati',sans-serif;padding:8px 4px;border-radius:10px;border:0;background:rgba(255,255,255,.14);color:#fff;cursor:pointer}.rtabs button.on{background:#fff;color:var(--navy)}.rbody{padding:14px 16px;overflow-y:auto;flex:1}.raud{display:flex;align-items:center;gap:10px;background:#EEF2F9;border-radius:14px;padding:10px 12px;margin-bottom:12px}.raud button{width:44px;height:44px;border-radius:50%;border:0;background:var(--orange);color:#fff;font-size:18px;cursor:pointer;flex:0 0 auto;box-shadow:0 6px 14px rgba(249,115,22,.35)}.raud .bar{flex:1;height:6px;border-radius:3px;background:#D5DDEB;overflow:hidden}.raud .bar i{display:block;height:100%;width:0;background:var(--orange);transition:width .2s linear}.raud span{font-size:12.5px;font-weight:600;color:var(--navy);min-width:0}.rli{display:grid;grid-template-columns:34px 1fr;gap:10px;padding:10px 4px;border-bottom:1px dashed var(--line);font-size:15px;line-height:1.55;opacity:0;animation:rise .4s ease forwards;font-family:'Poppins','Noto Sans Devanagari','Noto Sans Gujarati',sans-serif}.rli:last-child{border-bottom:0}.rli .em{font-size:22px;text-align:center;line-height:1.3}.rli.hl{background:#FFF7E6;border-radius:10px}.rfoot{padding:12px 16px calc(14px + env(safe-area-inset-bottom));border-top:1px solid var(--line);background:#FAFBFF}.rfoot label{display:flex;gap:10px;align-items:center;font-weight:600;font-size:14px;margin-bottom:10px;cursor:pointer;font-family:'Poppins','Noto Sans Devanagari','Noto Sans Gujarati',sans-serif}.rfoot input{width:22px;height:22px;accent-color:var(--orange)}.rfoot button{width:100%;font:700 15px 'Poppins',sans-serif;padding:13px;border:0;border-radius:12px;background:var(--navy);color:#fff;cursor:pointer}.rfoot button:disabled{opacity:.4}.ex.hint{border-color:var(--orange);animation:rise .45s ease forwards,glow 1.3s ease-in-out .5s infinite}@keyframes glow{0%,100%{box-shadow:0 4px 14px rgba(11,42,91,.07),0 0 0 0 rgba(249,115,22,.55)}50%{box-shadow:0 10px 24px rgba(249,115,22,.3),0 0 0 7px rgba(249,115,22,0)}}.tapme{position:absolute;left:50%;bottom:8px;transform:translateX(-50%);background:var(--orange);color:#fff;font-size:11.5px;font-weight:700;padding:5px 10px;border-radius:20px;white-space:nowrap;box-shadow:0 6px 14px rgba(249,115,22,.4);animation:bob 1s ease-in-out infinite;pointer-events:none}@keyframes bob{0%,100%{transform:translate(-50%,0)}50%{transform:translate(-50%,-5px)}}.ex.hint .seat{visibility:hidden}.tapph{text-align:center;padding:26px 16px 30px;color:var(--mut)}.tapph .big{font-size:44px;animation:bob2 1s ease-in-out infinite;display:inline-block}@keyframes bob2{0%,100%{transform:translateY(0)}50%{transform:translateY(-8px)}}.tapph b{display:block;color:var(--navy);font-size:17px;margin-top:6px}.tapph small{font-size:13px}.cap3{position:absolute;left:50%;bottom:12px;transform:translate(-50%,10px);background:rgba(11,42,91,.88);color:#fff;font-weight:700;font-size:14px;padding:8px 14px;border-radius:22px;white-space:nowrap;opacity:0;transition:opacity .35s,transform .35s;pointer-events:none;box-shadow:0 8px 20px rgba(0,0,0,.25);max-width:92%;overflow:hidden;text-overflow:ellipsis}.cap3.on{opacity:1;transform:translate(-50%,0)}.jstep{display:grid;grid-template-columns:repeat(4,1fr);gap:4px;margin:0 0 12px;position:relative}.jstep div{text-align:center;font-size:11px;font-weight:600;color:var(--mut);position:relative;padding-top:30px;transition:color .3s}.jstep div i{position:absolute;left:50%;top:0;transform:translateX(-50%);width:26px;height:26px;border-radius:50%;background:#E2E8F0;display:flex;align-items:center;justify-content:center;font-style:normal;font-size:13px;transition:.35s;z-index:1}.jstep div:not(:last-child):after{content:"";position:absolute;top:12px;left:calc(50% + 14px);right:calc(-50% + 14px);height:3px;border-radius:2px;background:#E2E8F0}.jstep div.done{color:var(--navy)}.jstep div.done i{background:var(--navy);color:#fff}.jstep div.done:not(:last-child):after{background:var(--navy)}.jstep div.now{color:var(--orange)}.jstep div.now i{background:var(--orange);color:#fff;transform:translateX(-50%) scale(1.18);box-shadow:0 0 0 5px rgba(249,115,22,.2)}
+.svgwrap .route{fill:none;stroke-linecap:round;stroke-linejoin:round}.svgwrap.room .route{stroke:#F97316;stroke-width:6}
+:root{--ln:#DCE3F0;--sl:#5B6785;--off:#E7ECF3;--y:#F59E0B;--yi:#14213D}
+.logo{display:flex;align-items:center;gap:10px}.logo i{width:50px;height:50px;border-radius:14px;background:linear-gradient(135deg,var(--navy),#1B4E9B);color:#FBBF24;font-style:normal;font-weight:800;font-size:19px;display:flex;align-items:center;justify-content:center;box-shadow:0 6px 16px rgba(11,42,91,.25);animation:pop .8s cubic-bezier(.2,1.3,.4,1)}.logo b{display:block;color:var(--navy);font-size:15.5px;line-height:1.2}.logo small{font-size:12px;color:var(--mut)}
+.pill.B1{background:#E0F2FE;color:#0369A1}.pill.B2{background:#EDE9FE;color:#6D28D9}.pill.B3{background:#DCFCE7;color:#15803D}
+.ex .seat span:nth-child(2) b{color:var(--navy)}
+.legend em.l19{background:#2EC4B6}.legend em.l18{background:#9D7BFF}
+#cellwrap{max-width:980px;width:100%;margin:0 auto;padding:0 14px 28px}
+.celltop{background:var(--card);border-radius:20px;padding:16px 18px;box-shadow:0 6px 20px rgba(11,42,91,.08);display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between}
+.celltop h2{font-size:17px;color:var(--navy)}.celltop p{font-size:12.5px;color:var(--mut)}
+#printSheet,#printArea{display:none}
+@page{size:A4 portrait;margin:10mm}
+@media print{*{-webkit-print-color-adjust:exact;print-color-adjust:exact}body{background:#fff;display:block;min-height:0}body>*{display:none!important}body:not(.pcell)>#printSheet{display:block!important}body.pcell>#printArea{display:block!important}
+#printSheet{font-family:'Poppins',Arial,sans-serif;color:#14213D}#printSheet .ph{display:flex;align-items:center;justify-content:space-between;border-bottom:3px solid #F59E0B;padding-bottom:6px;margin-bottom:10px}#printSheet .ph div{text-align:right;font-size:11px;color:#5B6785;line-height:1.35}#printSheet .ph b{display:block;font-size:15px;color:#0B2A5B}#printSheet .st{display:flex;justify-content:space-between;align-items:flex-end;margin-bottom:8px}#printSheet .st h2{font-size:16px}#printSheet .st span{font-size:11.5px;color:#5B6785}#printSheet table{width:100%;border-collapse:collapse;font-size:11px}#printSheet th{background:#0B2A5B;color:#fff;padding:5px 6px;text-align:left;font-weight:600}#printSheet td{padding:4px 6px;border-bottom:1px solid #DCE3F0;vertical-align:top}#printSheet td.c,#printSheet th.c{text-align:center}#printSheet td.s{font-weight:800;color:#C2410C;font-size:13px}#printSheet .loc{display:block;margin-top:10px;font-size:10.5px;color:#7C4A03;background:#FFF7E6;border:1px solid #FDE3B0;border-radius:6px;padding:6px 8px;line-height:1.5}
+.pn h1{font-size:22px}.pn .meta{margin:6px 0 10px;font-size:12px}.pn table{font-size:11px;border-collapse:collapse;width:100%}.pn td,.pn th{padding:2px 6px;border-bottom:1px solid #bbb;text-align:left}.pn .cols{columns:2;column-gap:20px}.pn svg{width:100%;height:auto;margin-bottom:8px}}
+</style></head><body>
+<div class="topbar"><div class="in"><div class="logo"><i>LJ</i><div><b>L J College of Computer Applications</b><small>Vastrapur, Ahmedabad</small></div></div><div class="sc"><b>Exam Centre · LJCCA</b>Gujarat University Practical Exam</div></div></div>
+<section class="hero"><h1>Seating Arrangement <span>Practical Exam Dec 2026</span></h1><p id="examTitle">B.S. (BCA) Semester 3 · Gujarat University · LJCCA</p></section>
+<main>
+<section class="search"><label for="enr">🎓 Enter your University Exam Seat Number</label><div class="row"><input id="enr" type="tel" inputmode="numeric" autocomplete="off" maxlength="6" placeholder="Seat No. e.g. 0601"><button id="go">Find My Seat</button></div><div class="hint">See your Lab, PC No. &amp; time for every practical with a live 3D walk to your PC.</div><div class="msg" id="msg"></div></section>
+<div class="stat" id="stat"></div>
+<section id="result"><div class="who" id="who"></div><div class="sec">Your Exams <small>Tap a card to see your PC</small></div><div class="exams" id="exams"></div><div class="swipe" id="swipe">← Swipe to see all exams →</div><div class="sec sec2">Find your PC</div><div class="map"><div class="panel" id="panel"></div></div><div class="note">PC numbers are pasted on each desk. Both labs are on the <b>First Floor</b>: climb the stairs, turn <b>left</b> at the top, then turn <b>left</b> again towards the labs – <b>Lab 19</b> comes first and <b>Lab 18</b> is right next to it. Please carry your College ID Card and Hall Ticket. If anything differs on the day, follow the instructions of the examiner.</div></section>
+</main>
+<div id="cellwrap"><style>
+.cell{margin-top:4px}.cellpanel{margin-top:14px;display:grid;gap:14px}
+.cellhead{display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between}
+.btn{min-height:44px;padding:0 16px;border-radius:10px;border:1px solid var(--ink);background:var(--bg);font-weight:700}
+.btn.dark{background:var(--ink);color:var(--bg)}
+.cellpanel{margin-top:22px;display:grid;gap:22px}
+.box{border:1px solid var(--ln);border-radius:14px;padding:18px;background:var(--card)}
+.box h3{font-size:19px;margin-bottom:10px}
+.grid2{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px}
+label.f{display:grid;gap:4px;font-size:14px;font-weight:700}
+label.f input{height:44px;border:1px solid var(--ln);border-radius:8px;padding:0 10px;background:var(--bg);font-size:16px;font-weight:500}
+.bchips{display:flex;flex-wrap:wrap;gap:8px}
+.bchip{min-height:44px;padding:6px 12px;border-radius:10px;border:1px solid var(--ln);background:var(--bg);text-align:left;font-size:14px;line-height:1.25}
+.bchip[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.stats{display:flex;flex-wrap:wrap;gap:10px 26px;font-size:15px}.stats b{font-size:22px;display:block}
+.warn{color:#b42318;font-weight:700}
+table{border-collapse:collapse;width:100%;font-size:14px}
+th,td{border-bottom:1px solid var(--ln);padding:6px 8px;text-align:left}th{font-size:13px;color:var(--sl)}
+td.n{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+.tbl{max-height:420px;overflow:auto}
+.row{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+#cell[hidden]{display:none}
+</style>
+<section class="cell">
+  <div>
+    <div class="celltop"><div><h2>🛠 Exam cell view</h2><p>Batch-wise lab allocation, closed PCs, door notices and new timetable upload.</p></div>
+      <button class="btn" id="cellToggle" aria-expanded="false">Open seating tools</button></div>
+    
+    <div id="cell" class="cellpanel" hidden>
+      <div class="box">
+        <h3>Lab settings</h3>
+        <div class="grid2">
+          <label class="f">Lab 18 closed PCs<input id="c18" placeholder="4, 29, 33"></label>
+          <label class="f">Students in Lab 18 per batch<input id="n18" type="number" min="0" max="70"></label>
+                    <label class="f">Lab 19 closed PCs<input id="c19" placeholder="none"></label>
+        </div>
+        <p class="muted" style="font-size:14px;margin:10px 0 0">Students are taken in attendance-sheet order: the first ones go to Lab 18 (working PCs in number order), the rest go to Lab 19. Changes here preview on this device only; use “Download updated page” to publish them.</p>
+      </div>
+
+      <div class="box">
+        <h3>Batch</h3>
+        <div class="bchips" id="chips"></div>
+        <div class="stats" id="stats" style="margin-top:16px"></div>
+      </div>
+
+      <div class="box">
+        <div class="row" style="justify-content:space-between"><h3 style="margin:0">Lab 18 · seat numbers on PCs</h3>
+          <button class="btn" data-print="18">Print Lab 18 notice</button></div>
+        <div class="mapbox" style="margin-top:10px" id="adm18"></div>
+        <div class="cap">Yellow = allotted. Grey with a cross = closed. Dashed = working but free (spare for breakdowns).</div>
+      </div>
+
+      <div class="box">
+        <div class="row" style="justify-content:space-between"><h3 style="margin:0">Lab 19 · seat numbers on PCs</h3>
+          <button class="btn" data-print="19">Print Lab 19 notice</button></div>
+        <div class="mapbox" style="margin-top:10px" id="adm19"></div>
+        <div class="cap">Lab 19 PCs are numbered 71 to 136. Yellow = allotted. Grey with a cross = closed. Dashed = spare.</div>
+      </div>
+
+      <div class="box">
+        <div class="row" style="justify-content:space-between"><h3 style="margin:0">Full list</h3>
+          <button class="btn" id="copyCsv">Copy as CSV</button></div>
+        <div class="tbl" style="margin-top:10px"><table><thead><tr><th>Sr</th><th>Seat no.</th><th>Name</th><th>Lab</th><th>PC</th></tr></thead><tbody id="tb"></tbody></table></div>
+      </div>
+
+      <div class="box">
+        <h3>Upload a new timetable</h3>
+        <p class="muted" style="margin:0 0 12px;font-size:15px">Upload the attendance-sheet PDF in the same Gujarat University format (one sheet per subject and batch). Marksheet pages are skipped.</p>
+        <div class="row"><input type="file" id="pdf" accept="application/pdf" style="max-width:100%">
+          <button class="btn dark" id="dl">Download updated page</button>
+          <button class="btn" id="copyJson">Copy data</button></div>
+        <div id="upMsg" class="muted" style="margin-top:10px;font-size:14px"></div>
+      </div>
+    </div>
+  </div>
+</section></div>
+<div id="printSheet"></div>
+<div id="printArea"></div>
+<footer>Concept, Design and Developed by: <b>Prof. Parth D. Joshi</b><br>Assistant Professor, L J College of Computer Applications<br><span style="opacity:.55;font-size:11px">Version v05.12-1700</span></footer>
+<script id="examdata" type="application/json">{"title":"B.S. (BCA) Semester 3 · Practical Exam December 2026","batches":[{"sem":"3","code":"DSC-C-BCA-233P","name":"Object Oriented Programming using Java","batch":"B1","time":"10:00 AM–12:00 PM","day":"Monday","date":"7 December 2026","s":[["0601","CHAVDA JAY BHARATBHAI"],["0602","PRAJAPATI JAY BHARATBHAI"],["0603","CHAUHAN JAYDEEP SHAKTIKUMAR"],["0604","MAKWANA JAYDIP GEMUBHAI"],["0605","PRAJAPATI JAYESH SURESHBHAI"],["0606","KOSHTI JAYKUMAR DEEPAKKUMAR"],["0607","RAVAL JAYKUMAR HIRENBHAI"],["0608","SONI JAYNARAYAN DINESHKUMAR"],["0609","VADADORIYA JAYNISHA LALLUBHAI"],["0610","CHAUHAN JEEL URFE VIVAN MEHULBHAI"],["0611","GOHEL JEEL JAYESHKUMAR"],["0612","KOTHARI JEEL SANJAYKUMAR"],["0613","PATEL JEELKUMAR ASHVINBHAI"],["0614","GOYANI JEETBHAI JANAKBHAI"],["0615","DARJI JENI AMITBHAI"],["0616","DESAI JENILKUMAR VIPULBHAI"],["0617","PADSALA JENSI BHADRESHBHAI"],["0618","KHAVADIYA JENULABEDIN ALTAF"],["0619","SOLANKI JIGARKUMAR AMRATBHAI"],["0620","DUDHAT JINAL HARSHDBHAI"],["0621","BALDANIYA JINALBEN HARIBHAI"],["0622","PARMAR JIYA ASHOKBHAI"],["0623","RAVAL JIYA UDAYBHAI"],["0624","SHAH JIYA CHETANBHAI"],["0625","PASI JYOTI DESHRAJ"],["0626","DHERYA KALAL"],["0627","TIWARI KALRAV RAKESHBHAI"],["0628","DARJI KAMINIBEN MAHENDRABHAI"],["0629","RAJPUT KANISHKA VISHNU"],["0630","RABARI KARASHANBHAI MAFAJI"],["0631","JAYSWAL KARISHMA KANAIYALAL"],["0632","POKIYA KARTIK ASHOKBHAI"],["0633","THAKOR KARTIK NARESHBHAI"],["0634","JADAV KASHISH DILIPBHAI"],["0635","THAKOR KASHYAK PRAVINBHAI"],["0636","PATEL KATHAN JALPESHKUMAR"],["0637","JAGANI KAVYA KETANBHAI"],["0638","PAREEKH KAVYA JAGDISHKUMAR"],["0639","SHAH KEVAL NIMLESH BHAI"],["0640","KHANJAN"],["0641","SUTHAR KHUSHAL PUKHRAJBHAI"],["0642","CHOROTIYA KHUSHBOO JETHARAM"],["0643","BHIL KHUSHI RAYMALBHAI"],["0644","MAHETA KHUSHI PRASHANTKUMAR"],["0645","MATHURIYA KHUSHI MAHENDRAKUMAR"],["0646","VACHHETA KHUSHI KAMLESHBHAI"],["0647","MAHIDA KHUSHIBEN RAJUBHAI"],["0648","PARATE KINJAL AMISHBHAI"],["0649","PRAJAPATI KINJAL MUKESHKUMAR"],["0650","MEHTA KINJALBEN BIPINCHANDRA"],["0651","VAGHELA KIRANBA VANRAJSINH"],["0652","PATEL KIRTAN DILIPBHAI"],["0653","SUMRA KIRTI PRAVINBHAI"],["0654","KATHERIYA KISHAN SINGH ATTAR SINGH"],["0655","PARMAR KOMALBEN SURESHBHAI"],["0656","BHADJA KRENSI JAYESHBHAI"],["0657","PRAJAPATI KRINA PARESHKUMAR"],["0658","VASOYA KRINA NARESHBHAI"],["0659","MALAVIYA KRINABEN PARESHBHAI"],["0660","DESAI KRISH BHARATBHAI"],["0661","GAJERA KRISH RAJESHBHAI"],["0662","KHANT KRISH BIRENBHAI"],["0663","MODI KRISH AGARARAM"],["0664","PRAJAPATI KRISH ALPESHBHAI"],["0665","MODI KRISHIKABEN KISHANBHAI"],["0666","CHAUHAN KRISHKUMAR LAXMANBHAI"],["0667","SACHANIYA KRISHKUMAR RAVIKUMAR"],["0668","VANKAR KRISHKUMAR HARESHBHAI"],["0669","CHAUHAN KRISHNA RASHMIKANT"],["0670","KANOJIYA KRISHNA RAMUBHAI"],["0671","PAREKH KRISHNA PALAKKUMAR"],["0672","YADAV KRISHNA MANOHAR"],["0673","VAGHELA KRISHNABEN JITENDRABHAI"],["0674","ZALA KRISHRAJSINH DHARMENDRASINH"],["0675","BODUWAR KRUNAL RAJESHBHAI"],["0676","JADAV KRUNAL ARVINDBHAI"],["0677","CHAUDHARI KRUPA PRADIPBHAI"],["0678","JETHVA KRUPA RAJESHBHAI"],["0679","BAGHEL KULDEEP INDRAPAL"],["0680","PANKHANIYA KULDIP HEMRAJBHAI"],["0681","AJAY KUMAR SINGH"],["0682","AKSHAY KUMAR"],["0683","RAHUL KUMAR"],["0684","YASH KUMAR"],["0685","SWETA KUMARI MANTOOPRASAD"],["0686","KOSHTI KUNAL RAJESHBHAI"],["0687","MEDIPALLY KUNAL ASHOKBHAI"],["0688","RANK KUNJ SANJAYBHAI"],["0689","SIJU KUSHAGRA DHANJI"],["0690","PATADIYA KUSHALI YOGESH"],["0691","PANCHASARA KUSUMBEN GHANSHYAMBHAI"],["0692","SAVLIYA LAKSH JAYSUKHBHAI"],["0693","THUBRE LAKSHYA"],["0694","ARYA LAVKUMAR VEERPRAKASH"],["0695","BAGHEL LAXMI KARANSINH"],["0696","RATHOD LENCY MAHESHBHAI"],["0697","SENJALIYA LENSI BHARATBHAI"],["0698","SAH LOVELYKUMARI BASANTKUMAR"],["0699","BODARA MADHAV ISHVARBHAI"],["0700","SHAKTAVAT MAHAVIRSINH MAHENDRASINH"],["0701","CHANDEKAR MAHEK NARESH"],["0702","GHANCHI MAHENOOR ABDULRAHIM"],["0703","GOSWAMI MAHI RAKESHGIRI"],["0704","ZANZARUKIYA MAHI PRAKASHBHAI"],["0705","GOHEL MAHIBEN NITINBHAI"],["0706","CHAVADA MAHIMA JAYANTIBHAI"],["0707","KANZA MAHMADAYAZ AMIRBHAI"],["0708","VAGHELA MALLIK AMRUTBHAI"],["0709","NAGPURKAR MAMTA BHAGAVANBHAI"],["0710","MAURYA MANISH OMPRAKASH"]]},{"sem":"3","code":"DSC-C-BCA-233P","name":"Object Oriented Programming using Java","batch":"B2","time":"12:30 PM–2:30 PM","day":"Monday","date":"7 December 2026","s":[["0711","YADAV MANISH RAMJAGBHAI"],["0712","AKASH MANNA"],["0713","THAKOR MANOJKUMAR ZILUBHAI"],["0714","PAREKH MANSI BHAVIKABEN"],["0715","PATEL MANSI CHANDRAKANTBHAI"],["0716","CHAUHAN MANSIBA BHARATSINH"],["0717","DUDHWALA MANTASABANO MO ILYAS"],["0718","HIRAPARA MAULI ASHVINBHAI"],["0719","CHITRODA MAULIKAKUNVAR ALPESHSINH"],["0720","TANK MAYUR HITESHKUMAR"],["0721","MANSURI MD UMAR ASIFBHAI"],["0722","BAROT MEET ASHOKKUMAR"],["0723","BUTANI MEET JAYANTIBHAI"],["0724","MANIYA MEET MAHESHBHAI"],["0725","PANCHAL MEET JITENDRA"],["0726","PARMAR MEET RAJENDRABHAI"],["0727","VALAND MEETKUMAR SANDIPKUMAR"],["0728","BHAVSAR MEGH DHAVALKUMAR"],["0729","RATHOD MEGHA DAVENDRAKUMAR"],["0730","MORADIYA MESHVA MUKESHBHAI"],["0731","SOLANKI MIHIR BIPINCHANDRA"],["0732","SOMPURA MIHIR RITESHBHAI"],["0733","BARANDA MIHIRKUMAR VIJAYBHAI"],["0734","KODIYA MILAN RAJESHBHAI"],["0735","SOLANKI MILAN DINESHBHAI"],["0736","RAVAL MILAP BHAVESHBHAI"],["0737","MAKWANA MILIND RAJESHBHAI"],["0738","SHARMA MINAKSHI BHASKARKUMAR"],["0739","ROT MINAXIKUMARI VIJAYPAL"],["0740","MIR MITA GHATALA"],["0741","PATEL MITANSHIBEN DINESHBHAI"],["0742","YADAV MITBHAI JAYANTIBHAI"],["0743","ZALA MITRAJSINH JAYENDRASINH"],["0744","VALA MITUL BHARATKUMAR"],["0745","KAGDI MO ADNAN ABDUL AZIZ"],["0746","KAPADIYA MO WAHID JAVIDBHAI"],["0747","MANSURI MO HANZLA AYAZBHAI"],["0748","SHAIKH MO AAKIB HUSSAIN FAKHRUL HASA"],["0749","MOMIN MOH REHAN MOH ASLAM"],["0750","SHAIKH MOHAMEDREHAN IMTIYAZ"],["0751","SAIYED MOHAMMAD FARUKH SAMSUDDIN"],["0752","SHAIKH MOHAMMADARHAN MOHAMMADILYAS"],["0753","SHAIKH MOHAMMADARSALLAN PARVEZAHMED"],["0754","BELIM MOHAMMADSALIK ABDULSATTAR"],["0755","ANSARI MOHAMMED ANAS MOHAMMED SAIF"],["0756","ANSARIJULAYA MOHAMMED AFIF ISRAR AHM"],["0757","MAHATMA MOHAMMED ZAINUL J"],["0758","MANSURI MOHAMMED SHAN MOHAMMED YASIN"],["0759","SHAIKH MOHAMMED MARUF MOHAMMED SHAHI"],["0760","SHAIKH MOHAMMEDSAMIR AHMEDALI"],["0761","SHAIKH MOHARSHAN MO USMAN"],["0762","MANSURI MOHD SAMIR HUSSAIN"],["0763","SHAIKH MOHDMUSTAFA IBRAHIMBHAI"],["0764","ANSARI MOHDUVESH SAMIR AHMED"],["0765","CHAUHAN MOHIT NARESHBHAI"],["0766","SHARMA MOHIT ASHOK"],["0767","SHAIKH MOHMAD SALIK M SAMIR"],["0768","SHAIKH MOHMMED FAIZ MOHMMED HAJI"],["0769","VEKARIYA MOINUDDIN JAVIDHUSEN"],["0770","SHAH MOKSH KAMALKUMAR"],["0771","DOSHI MOKSHANGI VIJAYKUMAR"],["0772","SHAH MOSAAD MOHAMMED SABIR"],["0773","VORA MOXA MAHESHBHAI"],["0774","SAHU MRUTUNJAY PRAMATHA"],["0775","SHAIKH MUHAMMADRAZA JAHIRABBAS"],["0776","CHAUHAN MUKESH KAILASH"],["0777","PATHAN MUKHDEER AEHMAD JAHURKHAN"],["0778","KAZI MUNAWARFATEMA IRFANBHAI"],["0779","MUFADDAL MUSAJIWALA"],["0780","GOHEL NAGDIP KIRANBHAI"],["0781","PATEL NAIYA TEJENDRA"],["0782","SARIYALA NAKUL LAXMANJI"],["0783","GOSWAMI NAMRATA MAHENDRABHAI"],["0784","KORI NANDANI RAMNARESH"],["0785","RATHOD NANDANI VINODKUMAR"],["0786","SHAIKH NASRINBANU ABDULRAHIM"],["0787","MALEK NAWABKHAN MAHEBUBKHAN"],["0788","PRAJAPATI NEHA PRAKASHBHAI"],["0789","PARMAR NEHANSHI NATVARBHAI"],["0790","SUVAGIYA NEMISH GORDHANBHAI"],["0791","MAKANI NETRA HARESHBHAI"],["0792","BHALALA NIDHI RASIKBHAI"],["0793","HARSURA NIDHI ASHISHKUMAR"],["0794","VEKARIYA NIHAR KAMLESH"],["0795","SOLANKI NIHARIKA RAJESHBHAI"],["0796","BORASE NIKHIL RAVINDRABHAI"],["0797","PATNI NIKITA BHARATBHAI"],["0798","JAMOD NIKUNJ RAMESHBHAI"],["0799","RAVAL NIKUNJ NAVINBHAI"],["0800","HINGU NIL GOVINDBHAI"],["0801","PATEL NIMESH ASHOKBHAI"],["0802","PATEL NIRAJKUMAR LALJIBHAI"],["0803","CHAUHAN NIRALI ARVINDBHAI"],["0804","DODIYA NIRALIBEN GOPALBHAI"],["0805","PAVAR NIRAV JAGDISHBHAI"],["0806","MADTA NISHA NARESHBHAI"],["0807","SHARMA NISHA MUKESH"],["0808","SHIROYA NISHTHABEN RAJESHBHAI"],["0809","BHESANIYA NITIN GOVINDBHAI"],["0810","SOLANKI NITIN VINUBHAI"],["0811","GURJAR NIYATI BHUPENDRABHAI"],["0812","PATEL NIYATI SANJAYBHAI"],["0813","RATHOD NIYATI NAIMESHBHAI"],["0814","CHAUHAN OM RAMFER"],["0815","PARMAR OM KAMLESHBHAI"],["0816","PATEL OM MUKESHBHAI"],["0817","PITRODA OM RAVIBHAI"],["0818","PATHAN OMANA IMRANKHAN"],["0819","SUTARIYA PAL ARVINDBHAI"],["0820","CHAUHAN PARTH DINESHBHAI"]]},{"sem":"3","code":"DSC-C-BCA-233P","name":"Object Oriented Programming using Java","batch":"B3","time":"3:00 PM–5:00 PM","day":"Monday","date":"7 December 2026","s":[["0821","CHAVDA PARTH RAMNIKBHAI"],["0822","PARMAR PARTH DIPAKKUMAR"],["0823","PRAJAPATI PARTH SANJAYBHAI"],["0824","MUDALIAR PARTHIV NITIN"],["0825","PARMAR PARTHIVKUMAR KIRITBHAI"],["0826","KHANT PARULBEN MUKESHBHAI"],["0827","KO PATEL ANITA RASIKBHAI"],["0828","PARTHIK PATEL"],["0829","MUDALIYAR PAVITRA KASHILIGAM"],["0830","DHAMELIYA PENILBHAI RAJUBHAI"],["0831","MOTIYANI PIYUSH GIRISHBHAI"],["0832","PARATE PIYUSH VINAYAK"],["0833","PRAJAPATI PIYUSH VAGHAJI"],["0834","KOLIPATEL POOJABEN ROHITBHAI"],["0835","CHOVISA PRACHI PRAKASHBHAI"],["0836","PATEL PRACHI RAKESHBHI"],["0837","PATEL PRACHI RAKESHKUMAR"],["0838","SAVAR PRACHI HARISH"],["0839","VADHIYA PRACHI VIJAYKUMAR"],["0840","VIHOL PRACHI VIJAYSINH"],["0841","RISIYA PRAGATI RAJUBHAI"],["0842","ABHISHEK PRAJAPATI"],["0843","PANCHAL PRATHAM HITENDRABHAI"],["0844","JADAV PRATHAMA MRUGESHBHAI"],["0845","BHAVSAR PRATIK UMESHKUMAR"],["0846","RABARI PRATIKBHAI NARANBHAI"],["0847","HIRANI PRATIKSHA NITINBHAI"],["0848","RATHAVA PRATIKSHA MAHESHBHAI"],["0849","PRAJAPATI PREMBHAI RAKESHBHAI"],["0850","PATEL PREMKUMAR INDRADEVPRASAD"],["0851","GELANI PRINCE GORDHANBHAI"],["0852","MAKWANA PRINCE MAHESHBHAI"],["0853","PANCHAL PRINCE SUNILKUMAR"],["0854","PRAJAPATI PRINCE VISHNUBHAI"],["0855","PATEL PRINSIBEN BHARATBHAI"],["0856","DATT PRIT NALINKUMAR"],["0857","PATEL PRIT JANAKBHAI"],["0858","SOLANKI PRITESH NARESHBHAI"],["0859","SINGH PRIYA VIRENDRA KUMAR"],["0860","PANCHAL PRIYABEN JAYANTIBHAI"],["0861","DABHI PRIYANKA SHAILESHKUMAR"],["0862","GUPTA PRIYANKA OMPRAKASH"],["0863","KUHADA PRIYANKA RAMJIBHAI"],["0864","MUNDHAVA PRIYANKA RAJESHBHAI"],["0865","DAMOR PRIYANKABEN SHANTILAL"],["0866","AGRAWAL PRIYANSHI VIJAYBHAI"],["0867","PATADIYA PRIYANSHI SUNILBHAI"],["0868","PRAJAPATI PRIYANSHI DAYALAL"],["0869","RAVAL PRIYANSHI ASHWINBHAI"],["0870","KANOJIYA PRIYANSHU SANJAYBHAI"],["0871","SISODIYA PRUTHAVIRAJ VIJENDRASINH"],["0872","THAKOR PRUTHVI GOVINDJI"],["0873","DHANANI PRUTHVIKUMAR HIMMATBHAI"],["0874","MENA PRUTHVIRAJ VIJEPAL"],["0875","VALA PRUTHVIRAJ ISHWARBHAI"],["0876","KHATIK PURAN BHERUBHAI"],["0877","RAO PURANSINGH ANOPSINGH"],["0878","PRAJAPATI PUSHKAR ASHWIN"],["0879","GADHAVI PUSHPDAN VISHNUDAN"],["0880","TAMANNA R R"],["0881","YUVRAJ R JAYSWAL"],["0882","SOLANKI RACHIT KISHORBHAI"],["0883","VAGHELA RACHIT DHARAMBHAI"],["0884","SOLANKI RADHIKA NARESHBHAI"],["0885","SHAH RAHI SHAILESHKUMAR"],["0886","RATHOD RAHUL MAHENDRA"],["0887","RAVAT RAHUL NARESHBHAI"],["0888","VANIYA RAHUL PARESHBHAI"],["0889","KATESHIYA RAHULBHAI BHUPATBHAI"],["0890","ADITYA RAJ"],["0891","DARJI RAJ PANKAJBHAI GANDALAL"],["0892","GORVADIYA RAJ JAYNTIBHAI"],["0893","MULANI RAJBHAI CHETANBHAI"],["0894","MUDALIAR RAJPRAKASH SARVAN"],["0895","POONAM RAJPUT"],["0896","RAJPUROHIT RAJVIRSINH HIRSINH"],["0897","VAGHARI RAKESH RAJUBHAI"],["0898","PATEL RAKSH YOGESHKUMAR"],["0899","MURTAZA RASSIWALA"],["0900","TANISHA RATAWA"],["0901","PARMAR RAVI RAJ BHARATBHAI"],["0902","PATEL RICHA BHAGIRATH"],["0903","SOLANKI RIDDHAM MAHESHBHAI"],["0904","AGRAWAL RIDDHI MUKESHBHAI"],["0905","DUDHAT RIDHAM MANOJBHAI"],["0906","RAMANANDI RIDHENBHAI SAMIRBHAI"],["0907","MODY RIMIKSHA JAY"],["0908","KHAIRNAR RINKU MANOHARBHAI"],["0909","PATEL RISHI HIRENBHAI"],["0910","RAI RISHIKA ASHISHKUMAR"],["0911","RATNANI RISHIKUMAR KIRITBHAI"],["0912","PATANI RITESHKUMAR KISHORBHAI"],["0913","MISHRA RITIK NARENDRA"],["0914","BAROT RIYA PARESHKUMAR"],["0915","PATEL RIYA NIMESH"],["0916","TANDLEKAR RIYA JAYESHBHAI"],["0917","VAGHASIYA RIYA CHETANBHAI"],["0918","MAKWANA ROHAN KAMLESHKUMAR"],["0919","PARMAR ROHAN CHANDRAKANTBHAI"],["0920","PRAJAPATI ROHAN DASHRATHBHAI"],["0921","SENVA ROHITBHAI NARSIBHAI"],["0922","JANA RONAK ASIT"],["0923","LAKHMANI RONAK MANOJBHAI"],["0924","RATHAVA RONAKKUMAR SANJAYBHAI"],["0925","TIVAR RONIK VIJAYBHAI"],["0926","PARMAR ROSHAN KANUBHAI"],["0927","BHAVSAR ROSHNI PREMCHANDBHAI"],["0928","PATEL RUDRA BHARATBHAI"],["0929","RAJPUROHIT RUDRA JAGDISH"],["0930","VACHHETA RUDRA MUKESHBHAI"],["2220","AKSHAY DE"],["2221","BALYA AARTI"]]},{"sem":"3","code":"IDC-BCA-234P","name":"Data Analysis using Tableau","batch":"B1","time":"10:00 AM–11:30 AM","day":"Tuesday","date":"8 December 2026","s":[["0001","SHAIKH AARZU KASIMBHAI"],["0002","GOHIL ABHAY RAJESHBHAI"],["0003","SHAIKH ALMIRAHBANU MOHAMMED NASIR"],["0004","VEKARIYA ALVEESHA ARVINDBHAI"],["0005","GAJAM AMAR AMBALAL"],["0006","RATHAUR AMITSINGH SUNILKUMAR"],["0007","CHAVDA ANJALI VIJAYBHAI"],["0008","RAJ ASENDRA"],["0009","DHABAI ASHKA MAHESHKUMAR"],["0010","SHAH BHAGYA PRAKASHBHAI"],["0011","SHUBHAM BHANUSHALI"],["0012","PARMAR BHARGAV MANJIBHAI"],["0013","SHARMA BHARNI PRIYA HEMANT"],["0014","KANZARIYA BHAVIKA BHARATBHAI"],["0015","ZALA BHAVYA MITESHKUMAR"],["0016","SHARMA CHANCHAL RAVINDRA"],["0017","PATEL CHARVI LALITBHAI"],["0018","SONI CHERI UMESH"],["0019","MORI DARSHIL BABUBHAI"],["0020","MAURYA DEVANG MAHENDRA"],["0021","PITANJAY DHANASHREE RAVINDRABHAI"],["0022","RATHOD DHAVAL MUKESHBHAI"],["0023","VIRPURA DHRUVILSINH UPENDRASINH"],["0024","VEGDA DIGVIJAY MAGHABHAI"],["0025","ZOPE DIPAK VASANTBHAI"],["0026","GUPTA DIYA RAJKUMAR"],["0027","ANSARI ELEEN FARZADAHMED"],["0028","RATHOD FENIL NALINBHAI"],["0029","SARDHARA FENIL MOHANBHAI"],["0030","THAKKAR GAUTAM JAYESHKUMAR"],["0031","SHELAR HAPPYBEN ASHOKBHAI"],["0032","PRAJAPATI HARDIK SHRI RAMNIVAS"],["0033","RADADIYA HARMI ATULBHAI"],["0034","SATHAVARA HARMIL HITESHBHAI"],["0035","DAYMA HARSH KAILASHBHAI"],["0036","PARMAR HARSHBHAI CHANDUBHAI"],["0037","GOHEL HELI NEVIL"],["0038","PALIWAL HEMANT MOHANLAL"],["0039","KUMPAVAT HET KUVARBA BRIJESHSINH"],["0040","KHALASI HETVI KAMLESHKUMAR"],["0041","PRAJAPATI HETVI RAJUBHAI"],["0042","CHUDASAMA HIRAL HEMANTKUMAR"],["0043","RATHOD HIRAL CHANDUBHAI"],["0044","VORA HITEN LALITBHAI"],["0045","REGAR HITESH SURESHCHANDRA"],["0046","PRAJAPATI HITESHKUMAR TARACHAND"],["0047","PATEL ISHA NITINKUMAR"],["0048","VAGHASIYA JANVI NILESHBHAI"],["0049","DESAI JASMIN NARANBHAI"],["0050","BHADARKA JAYDEV KHIMBHAI"],["0051","KHER JAYDIP HARESHBHAI"],["0052","MITALIYA JAYDIP MUKESHBHAI"],["0053","RIYA JAYESHBHAI POOJARA"],["0054","PATOLIYA JENSI VIPULBHAI"],["0055","MAKWANA JINALBEN MUKESHBHAI"],["0056","MACHCHHAR JINESH RASHMINKUMAR"],["0057","PARIHAR JITENDRA DASHRATHBHAI"],["0058","BHAVSAR JUI PRASHANT"],["0059","SHAIKH JUVERIYA ABDUL HAFIJ"],["0060","JATIN KALAL"],["0061","MODI KARTIK DIVYANGBHAI"],["0062","PANDYA KARTIK KAMLESHBHAI"],["0063","ODEDARA KEVAL BHARATBHAI"],["0064","MALI KHUSHVANSH PRAMODBHAI"],["0065","MITALIYA KRISH SANJAYBHAI"],["0066","PANCHAL KRISH HEMANGBHAI"],["0067","PATEL KRISHA KALPESHBHAI"],["0068","THAKKAR KRISHA DINESHBHAI"],["0069","VYAS KRISHNABEN VIPULBHAI"],["0070","ASARI KULDEEPKUMAR RANCHHODBHAI"],["0071","DEEPAK KUMAR"],["0072","SOHALIYA KUNJ GHANSHYAMBHAI"],["0073","KHER MAHAVIR JORSANGBHAI"],["0074","PATEL MAHI DHARMESHBHAI"],["0075","MONPARA MAITRI KALPESHBHAI"],["0076","VYAS MALHAR YAGNIKBHAI"],["0077","THAKOR MAYURSINH SURAJSINH"],["0078","BADRESHIYA MEET RAMESHBHAI"],["0079","LATHIGARA MEET RAJESHBHAI"],["0080","RAMANUJ MEET JITENDRA"],["0081","MENDRANI MEETALI NURALIBHAI"],["0082","DABHI MEHUL HASMUKHBHAI"],["0083","RABARI MIT BHIKHABHAI"],["0084","ANSARI MOHAMMAD UZAIR MUFEESAHMED"],["0085","KAVADE MOHIT GOVINDBHAI"],["0086","PANDEY MOHIT RATENDRA"],["0087","TRIVEDI MOKASHA JAIMINKUMAR"],["0088","DHAMELIYA NAITRIBEN ASHVINBHAI"],["0089","SHAIKH NASRINBANU QUTBUDDIN"],["0090","PARMAR NAYAN HIMATBHAI"],["0091","SHAH NEEV CHANDRAKANT"],["0092","PATEL NETRA PRAKASHKUMAR"],["0093","MAURYA NISHA RAMBUJHAVAN"],["0094","JETHVA NISHABEN DINESHBHAI"],["0095","RANA NIYATIBA DHARMENDRASINH"],["0096","PITHIYA PANKAJ LILABHAI"],["0097","BAROT PARTH VASANTBHAI"],["0098","BHUNGANI PARTHKUMAR DILIPBHAI"],["0099","LAVINA PARUMALANI"],["0100","SUTAR PAYAL RATILAL"],["0101","PARMAR POOJA RAJENDRABHAI"],["0102","THAKOR PRATIKBHAI BALDEVBHAI"],["0103","SOLANKI PRERANA NILESHBHAI"],["0104","KAMANI PRINCE CHETANBHAI"],["0105","LAKSHAKAR PRINCE SATYAPRAKASH"],["0106","MER PRUTHVI DIPAKBHAI"],["0107","KHACHAR RAJDEEP INDRAJITBHAI"],["0108","PRAJAPATI RAJU MAHENDRA"],["0109","SHARMA RAMESH RAMPRASAD"],["0110","MAYANK RATHI"],["0111","SONI RISHIKUMAR DILIPBHAI"],["0112","KANZARIYA RIYA KANAIYALAL"],["0113","MEHTA RIYA HEMALBHAI"],["0114","DESAI RONAK MAHESHBHAI"],["0115","MAKWANA RONAK KISHANBHAI"]]},{"sem":"3","code":"IDC-BCA-234P","name":"Data Analysis using Tableau","batch":"B2","time":"12:30 PM–2:00 PM","day":"Tuesday","date":"8 December 2026","s":[["0116","DEVCHANDANI RUDRA NARESHKUMAR"],["0117","DABHI RUPALI NITINBHAI"],["0118","SARERIYA RUTVIKBHAI MERUBHAI"],["0119","PARMAR SAGAR TULSIBHAI"],["0120","KHUSHBU SAIN"],["0121","KHALASI SAMARTH DIPAKBHAI"],["0122","KHATRI SAUDABANU MOHAMMADAIYUB"],["0123","PARMAR SAVAN UMESHBHAI"],["0124","RAJPUT SHALINI SINGH KAMLESH SINGH"],["0125","TINKESH SHARMA"],["0126","PRAJAPATI SHIVAM RANVEER"],["0127","RAVALIYA SHIVANI VIRAMBHAI"],["0128","TATARIA SHREYA KAMESHBHAI"],["0129","PITHIYA SHUBHAM JETHABHAI"],["0130","SOLANKI SHUBHAMKUMAR ASHOKBHAI"],["0131","JAIN SILVI DILIP"],["0132","ANJALI SINDAL"],["0133","VAIBHAV SINGH"],["0134","YASH SINGH"],["0135","RABARI SMIT BABUBHAI"],["0136","RAJ SMIT NIRANJANKUMAR"],["0137","SAYJA SONALI KAMLESHBHAI"],["0138","MAYANI SUJITA JAGDISHBHAI"],["0139","JAISWAL SURAJ SIKANDAR"],["0140","KEVAT SURAJ SIPAHILAL"],["0141","PARMAR TANISHA FIROZBHAI"],["0142","KOSHIYA TARUNBHAI GHANSHYAMBHAI"],["0143","NAI TIRTHKUMAR MANOJKUMAR"],["0144","ZINZUVADIYA TRUPESH RAJUBHAI"],["0145","JHA VAISHALI RAJIVBHAI"],["0146","BHATIA VEDANT RAVI"],["0147","PAMPANIYA VIJAY KARSHANBHAI"],["0148","RAJBHAR VIJAY DHRUVKUMAR"],["0149","RATHAVA VIKASKUMAR MUKESHBHAI"],["0150","HARIJAN VIKRAMBHAI GHANSHYAMBHAI"],["0151","PADASARIYA VIRSHASH MUKESHBHAI"],["0152","SONEJA VISHAKHA TINUBHAI"],["0153","BHADANIYA VISHAL ARVINDBHAI"],["0154","MEENA VIVEK SHANTILAL"],["0155","MER VIVEK MUKESHBHAI"],["0156","PATADIYA VRAJESH DEVANGBHAI"],["0157","SHAIKH WASIAHMED MO SIRAJ"],["0158","SONI YASH MANISHBHAI"],["0159","BHARVAD YUVRAJ MAHESHBHAI"],["0160","DABHI YUVRAJ SURESHBHAI"],["0161","RANK ZALAK PANKAJBHAI"],["0162","PATEL AADIL ALPESHKUMAR"],["0163","DHOBI ABHISHEK ARJUNLAL"],["0164","VAGHASIYA ADITYA RAJESHBHAI"],["0165","THAKOR AKSHAY PARBATBHAI"],["0166","MODIYA ALEX AMIT"],["0167","PANCHAL ALPESHBHAI GANDABHAI"],["0168","JAISWAL AMIT VEDPRAKASH"],["0169","SAHIL ANILBHAI PARMAR"],["0170","UKANI ANISHABEN PARESHBHAI"],["0171","PATEL ARYA JAYENDRA"],["0172","GOHIL ARYAN DHIRAJLAL"],["0173","SOLANKI ARYAN ASHWINBHAI"],["0174","PARMAR BALDEV JASHVANTKUMAR"],["0175","PATEL BANSI RAJESHBHAI"],["0176","VAGHELA BHAKTI BIPINBHAI"],["0177","RATHOD BHAKTIL KAMLESHBHAI"],["0178","PATEL BHAVESHKUMAR PRAVINBHAI"],["0179","PANCHAL CHINTAN NIMESHBHAI"],["0180","PANVECHA CHIRAG CHEHUBHAI"],["0181","KANZARIYA DARSHAN PARESHBHAI"],["0182","VAGHASIYA DARSHAN KISHORBHAI"],["0183","VAGHELA DARSHAN MAHESHBHAI"],["0184","CHUNARA DARSHIT RANJITBHAI"],["0185","RAKHOLIYA DEVANSHI PRAVINKUMAR"],["0186","KANPARIYA DEVARSH GIRISHBHAI"],["0187","KANZARIYA DHAVAL PRAVINBHAI"],["0188","KAMALIYA DHRUV KANUBHAI"],["0189","SANGHANI DHRUV BHARATBHAI"],["0190","PRAJAPATI DHRUVI PANKAJBHAI"],["0191","HIRPARA DHRUVIKBHAI RAMESHBHAI"],["0192","PANCHAL DHRUVIL DHAVALBHAI"],["0193","VALAND DHRUVIL VISHNUBHAI"],["0194","RAMANUJ DHRUVKUMAR MUKESHKUMAR"],["0195","VEGAD DHRUVKUMAR RAJESHBHAI"],["0196","TELI DIMPAL OMPRAKASH"],["0197","SUTHAR DINESHKUMAR AMBALAL"],["0198","SONI DIPESH SATYANARAYANBHAI"],["0199","PATEL DISHA ATULBHAI"],["0200","MISTRY DISHABEN MUKESHBHAI"],["0201","INGRODIYA DIXIT JAGDISHBHAI"],["0202","KORAT DRASHTI BHIKHUBHAI"],["0203","AANKOLIYA FENIL CHANDRESHBHAI"],["0204","KAKADIYA FENIL MAHESHBHAI"],["0205","KUMBHANI GOPI VIPULBHAI"],["0206","MUDALIYAR HARSH RITESHKUMAR"],["0207","VALAND HARSHALI DINESHBHAI"],["0208","BAVALIYA HARSHBHAI RAMJIBHAI"],["0209","RATHOD HARSHDEEP AMRATSINGH"],["0210","ASODARIYA HARSHIL JAGDISHBHAI"],["0211","PANCHAL HARSHKUMAR BHANUBHAI"],["0212","BADAL HARVIBEN MITESHBHAI"],["0213","PARMAR HASTI UPENDRABHAI"],["0214","PATEL HEER SANJAYKUMAR"],["0215","SONI HELI PRAKASHBHAI"],["0216","PATEL HENSIBEN HASMUKHBHAI"],["0217","SUTHAR HERIKA KALPESHBHAI"],["0218","KATARA HETAVI RAKESHBHAI"],["0219","NATHANI HIMANI MAHESHBHAI"],["0220","DASADIYA HONEY BHAVESHKUMAR"],["0221","KALSARIYA JAGDISH DHIRUBHAI"],["0222","NISAD JAGDISH HARISHBHAI"],["0223","KATHIRIYA JANHAVI NARESHKUMAR"],["0224","JODHANI JANVI MAHENDRABHAI"],["0225","PRAJAPATI JASMIN KAMLESHBHAI"],["0226","LUHAR JAY VIKRAMBHAI"],["0227","ROAT JAY"],["0228","GOHIL JAYDEV BHAGUBHAI"],["0229","CHUDGAR JAYDIP DIPAKKUMAR"],["0230","PATEL JINA RAKESH"]]},{"sem":"3","code":"IDC-BCA-234P","name":"Data Analysis using Tableau","batch":"B3","time":"2:30 PM–4:00 PM","day":"Tuesday","date":"8 December 2026","s":[["0231","JADEJA JINALBA KARANSINH"],["0232","PATEL JIYA RAKESH"],["0233","SAGAR KAMYA SURESHBHAI"],["0234","BHATT KARTIKEY SANDIP KUMAR"],["0235","PUROHIT KAVITA PRAVINKUMAR"],["0236","VEKARIYA KETVI PIYUSHBHAI"],["0237","VEKARIYA KHUSHKUMAR JAYSUKHBHAI"],["0238","DHRUV KORI"],["0239","PRAJAPATI KRISHA MAHENDRAKUMAR"],["0240","KASWALA KRISHNA ROHITBHAI"],["0241","PATEL KRISHNA JAGDISHBHAI"],["0242","DAVE KRISHNABEN JAYESHBHAI"],["0243","RAHEVAR KRISHNARAJSINH VIRENDRASINH"],["0244","PATEL KRUNALKUMAR KANAIYALAL"],["0245","DODIYA KRUSHNSINH KARANSINH"],["0246","NAKIYA KULDIPBHAI BHIKHABHAI"],["0247","HITESH KUMAR"],["0248","MEET KUMAR PRAJAPAT"],["0249","NILESH KUMAR SINGH"],["0250","PARIHAR LAKSHYA BRIJESH"],["0251","RAJPUT LOVE NISHANT"],["0252","BARASARA MAHEK NARENDRABHAI"],["0253","DHOLAKIYA MAITRI JIGNESHBHAI"],["0254","PRAJAPATI MAYANKBHAI HITESHBHAI"],["0255","THAKOR MAYUR BABUBHAI"],["0256","PRAJAPATI MITALBEN MUKESHBHAI"],["0257","JAYSVAL MITLESHKUMAR SATYAPRAKASH"],["0258","PANCHAL MITUL BHEMABHAI"],["0259","SORATHIYA MOHD SIDDIQUE HAROON"],["0260","CHAUHAN MUSKAN VINODBHAI"],["0261","VAGHELA NANDINI GAUTAMBHAI"],["0262","SOLANKI NANDINIBEN RAJESHBHAI"],["0263","BHATIYA NEEL BHAVESHBHAI"],["0264","KORI NENCY RAMESHBHAI"],["0265","GADHIYA NEVIL MUKESHBHAI"],["0266","DESAI NIDHI PRAFULBHAI"],["0267","RABARI NIDHIBEN SHAMBHUBHAI"],["0268","PRAJAPATI NIKHIL HARENDRA"],["0269","SOLANKI NIKUNJKUMAR NARESHABHAI"],["0270","JAMNESHA NILESHBHAI VIJAYBHAI"],["0271","MAKWANA NILESHBHAI KISHORBHAI"],["0272","RAJBHAR NIRMAL JOGENDRARAY"],["0273","KHER NISHA KOKSINH"],["0274","PATEL NISHA VIPULKUMAR"],["0275","SUTHAR NIYATIBEN KIRITBHAI"],["0276","VISHWAKARMA OHM RAJESHBHAI"],["0277","MISHRA OM CHANDRAPRAKASH"],["0278","TANK OM JADAVBHAI"],["0279","NASIT PARI MHENDRABHAI"],["0280","SENJALIYA PARI GOPALBHAI"],["0281","SHAH PARSHVIBEN PANKAJBHAI"],["0282","KACHHADIYA PARTH MUKESHBHAI"],["0283","PRAJAPATI PARULBEN RAMESHBHAI"],["0284","PATEL PARV VISHNUBHAI"],["0285","SAKRIYA PIYUSH KANTIBHAI"],["0286","SHARMA POOJA MURLIDHAR"],["0287","BHAVESH PRAJAPATI"],["0288","TOMAR PRASHANT RAKESHSINGH"],["0289","SHUKLA PRAYAG ATITBHAI"],["0290","PRAJAPATI PRIMA PRAVINBHAI"],["0291","BHANDERI PRINS HASMUKHBHAI"],["0292","BHALALA PRUTHVI BHARATBHAI"],["0293","DOBARIYA PUNIT UPENDRABHAI"],["0294","SHRIMALI PURVANG ANILKUMAR"],["0295","PANCHAL PUSHKAR GAURANG BHAI"],["0296","NAYAK RADHABEN SANJAYBHAI"],["0297","SUTHAR RAHUL SHREEDEVILAL"],["0298","DARJI RAM"],["0299","SHAH RESHMI TARKESHWAR"],["0300","BHARWAD RIDDHI CHIRAG"],["0301","RANK RIDDHI ASHOKBHAI"],["0302","VIRANI RITU SANJAYBHAI"],["0303","NAVADIYA RONAKBHAI VIPULBHAI"],["0304","RATHOD RONITKUMAR DINESHBHAI"],["0305","SINGH ROSHANSINGH ROHITSINGH"],["0306","PATEL RUBY DINESHBHAI"],["0307","GUNPAL RUDRA RATANLAL"],["0308","PANCHAL RUDRA KAMLESHKUMAR"],["0309","TUKADIYA RUDRA GIRDHARBHAI"],["0310","DESANI RUTIK DHARMESHBHAI"],["0311","GAJERA RUTUNJ ATULBHAI"],["0312","PRAJAPATI RUTVIK BHARATKUMAR"],["0313","JADAV SANDIP BHARATBHAI"],["0314","RAVAT SATISHKUMAR SURYASINH"],["0315","PANCHA SHAN PRAKASHBHAI"],["0316","KANISHK SHARMA"],["0317","THAKKAR SHYAMAL PANKAJKUMAR"],["0318","CHAVDA SIDDHARAJSINH VIKRAMSINH"],["0319","KHARADI SMIT VASANTKUMAR"],["0320","PATEL SMITBHAI MAHESHBHAI"],["0321","SOLANKI SOUMYA KANTIBHAI"],["0322","PANCHAL SRUSHTIBEN ARVINDBHAI"],["0323","UPADHYAY SWATI JAGDISHBHAI"],["0324","GOEL TANISH SURENDRA"],["0325","AMIN TANVI MONTUKUMAR"],["0326","ADALJA TIRTHKUMAR JAYESHBHAI"],["0327","CHAUHAN TWISHA KANJIBHAI"],["0328","THAKKAR VAIDEHI HITESHKUMAR"],["0329","BHAVSAR VANSH NIKUNJ"],["0330","PIPALIYA VEDANT MAHESHBHAI"],["0331","RAJPUROHIT VISHALSINH SHAKTISINH"],["0332","PRAJAPATI VISHVESH BAKULBHAI"],["0333","BHAYANI VISHWA BHAVESHBHAI"],["0334","PATEL YASH ALPESHKUMAR"],["0335","YADAV YASH SUBHASHBHAI"],["0336","THAKOR YASHKUMAR RANDHIRBHAI"],["0337","MALI YASHRAJ KRISHNABHAI"],["0338","PATEL YASHVI ASHVINBHAI"],["0339","SURYAVANSHI YASHVI TARUNKUMAR"],["0340","MAKWANA YATRI KANUBHAI"],["0341","GONDALIYA YUG NILESHBHAI"],["1259","MAHESH KUMAR"],["1278","MISHRA KOMAL SURESHKUMAR"],["30001","MEHTA KHUSHI NAYANBHAI"],["2220","AKSHAY DE"],["2221","BALYA AARTI"]]}]}</script>
+<script id="labconfig" type="application/json">{"lab18":{"closed":[4,29,33,51,52,70],"take":55},"lab19":{"closed":[75,78,83,94]}}</script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script>
+{
+const $=s=>document.querySelector(s);
+const esc=v=>String(v).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+let DATA=JSON.parse($('#examdata').textContent);
+const BASECFG=JSON.parse($('#labconfig').textContent);
+let CFG=JSON.parse(JSON.stringify(BASECFG));
+try{const s=localStorage.getItem('ljcca-lab-cfg-v2');if(s)CFG=JSON.parse(s)}catch(e){}
+const RM=matchMedia('(prefers-reduced-motion: reduce)').matches;
+/* Lab 18 floor plan, drawn as in the hand sketch: door on the left. */
+const L18=[];
+const row=(pcs,x0,y,w,h)=>pcs.forEach((p,i)=>L18.push({p,x:x0+i*w,y,w,h}));
+const rng=(a,b)=>{const r=[];if(a<=b)for(let i=a;i<=b;i++)r.push(i);else for(let i=a;i>=b;i--)r.push(i);return r};
+row(rng(1,10),170,20,80,50);
+row(rng(20,11),170,130,80,46);row(rng(21,30),170,176,80,46);
+row(rng(40,31),170,290,80,46);row(rng(41,50),170,336,80,46);
+row(rng(62,51),130,470,70,50);
+rng(70,63).forEach((p,i)=>L18.push({p,x:20,y:20+i*48,w:64,h:48}));
+const L19=[];const row19=(pcs,x0,y,w,h)=>pcs.forEach((p,i)=>L19.push({p,x:x0+i*w,y,w,h}));
+row19(rng(71,82),130,20,70,50);
+row19(rng(93,83),90,150,80,46);row19(rng(94,104),90,196,80,46);
+row19(rng(115,105),90,300,80,46);row19(rng(116,126),90,346,80,46);
+row19(rng(136,127),190,470,78,50);
+const PCS19=L19.map(c=>c.p).sort((a,b)=>a-b);
+
+function alloc(){
+  const c18=new Set(CFG.lab18.closed),c19=new Set(CFG.lab19.closed);
+  const w18=rng(1,70).filter(p=>!c18.has(p)),w19=PCS19.filter(p=>!c19.has(p));
+  return DATA.batches.map(b=>{
+    const take=Math.min(CFG.lab18.take,w18.length,b.s.length);
+    const list=b.s.map(([seat,name],i)=>i<take?{seat,name,lab:18,pc:w18[i]}:{seat,name,lab:19,pc:w19[i-take]??null});
+    return {b,list,spare18:w18.slice(take),short19:list.filter(x=>x.lab===19&&x.pc==null).length,free19:Math.max(0,w19.length-(b.s.length-take))};
+  });
+}
+let A=alloc();
+function svgLab(lab,lbl,hi){
+  const L=lab===18?L18:L19,c=new Set(lab===18?CFG.lab18.closed:CFG.lab19.closed),dy=lab===18?420:60;
+  const cells=L.map(({p,x,y,w,h})=>{
+    const t=lbl.get(p),off=c.has(p),on=hi===p;
+    const fill=on?'#FFB703':off?'var(--off)':t?'#fff3b8':'transparent';
+    const dash=!off&&!t&&!on?' stroke-dasharray="4 3"':'';
+    const tc=on||t?'#101418':'currentColor';
+    return `<g><rect x="${x+2}" y="${y+2}" width="${w-4}" height="${h-4}" rx="5" fill="${fill}" stroke="${on?'#101418':'var(--sl)'}" stroke-width="${on?3:1}"${dash}/>`+
+    (off?`<path d="M${x+8} ${y+8}L${x+w-8} ${y+h-8}M${x+w-8} ${y+8}L${x+8} ${y+h-8}" stroke="var(--sl)" stroke-width="1.2" opacity=".6"/>`:'')+
+    `<text x="${x+w/2}" y="${y+(t?17:h/2+5)}" text-anchor="middle" font-size="${on?15:12}" font-weight="${on?800:600}" fill="${tc}" opacity="${off?.55:1}">PC ${p}</text>`+
+    (t?`<text x="${x+w/2}" y="${y+h-10}" text-anchor="middle" font-size="14" font-weight="800" fill="#101418">${esc(t)}</text>`:'')+
+    (on&&!RM?`<rect x="${x-4}" y="${y-4}" width="${w+8}" height="${h+8}" rx="9" fill="none" stroke="#FB8500" stroke-width="5"><animate attributeName="stroke-opacity" values="1;.15;1" dur="1.3s" repeatCount="indefinite"/></rect>`:on?`<rect x="${x-4}" y="${y-4}" width="${w+8}" height="${h+8}" rx="9" fill="none" stroke="#FB8500" stroke-width="5"/>`:'')+`</g>`}).join('');
+  const rp=hi!=null&&typeof labPath==='function'?labPath(lab,hi):'';
+  return `<svg viewBox="0 0 990 540" role="img" aria-label="Lab ${lab} floor plan" style="color:var(--ink)"><rect x="1" y="1" width="988" height="538" rx="10" fill="none" stroke="var(--ln)" stroke-width="2"/>${cells}${rp?`<path d="${rp}" fill="none" stroke="rgba(251,133,0,.15)" stroke-width="16" stroke-linecap="round" stroke-linejoin="round"/><path class="route lroute" d="${rp}"/><g class="walker" style="display:none"><circle r="12" fill="#fff" stroke="#FB8500" stroke-width="5"/><text y="${(()=>{const c=L.find(o=>o.p===hi),v=+rp.split(/[VH]/).pop();return c&&v>c.y+c.h/2&&!/H[\d.]+$/.test(rp)?33:-19})()}" text-anchor="middle" font-size="15" font-weight="800" fill="#FB8500">YOU</text></g>`:''}
+  <g><rect x="0" y="${dy}" width="16" height="96" fill="var(--y)"/><text x="26" y="${lab===19?40:dy+54}" font-size="15" font-weight="800" fill="currentColor">Door</text><path d="M30 ${lab===19?52:dy+66}h36m-10-8 10 8-10 8" stroke="currentColor" stroke-width="2.5" fill="none"/></g></svg>`;
+}
+const svg18=(l,h)=>svgLab(18,l,h),svg19=(l,h)=>svgLab(19,l,h);
+/* Path inside a lab: door -> aisle -> in front of the PC. */
+function labPath(lab,pc){
+  const L=lab===18?L18:L19,c=L.find(o=>o.p===pc);if(!c)return '';
+  const cx=c.x+c.w/2,cy=c.y+c.h/2;
+  if(lab===18){
+    const X=112,start='M8 445 H'+X;
+    if(c.x<100)return `${start} V${cy} H${c.x+c.w+12}`;
+    const ais=[100,256,426],a=ais.reduce((m,v)=>Math.abs(v-cy)<Math.abs(m-cy)?v:m);
+    const edge=cy<a?c.y+c.h+12:c.y-12;
+    return `${start} V${a} H${cx} V${edge}`;
+  }
+  const X=58,start='M8 110 H'+X;
+  const ais=[110,271,431],a=ais.reduce((m,v)=>Math.abs(v-cy)<Math.abs(m-cy)?v:m);
+  const edge=cy<a?c.y+c.h+12:c.y-12;
+  return a===110?`M8 110 H${cx} V${edge}`:`${start} V${a} H${cx} V${edge}`;
+}
+
+/* ================= student side ================= */
+const MON=['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'],DAYS=['Sunday','Monday','Tuesday','Wednesday','Thursday','Friday','Saturday'];
+const MONF=['january','february','march','april','may','june','july','august','september','october','november','december'];
+const pdate=s=>{const m=String(s).trim().split(/\s+/);return new Date(+m[2],MONF.indexOf(m[1].toLowerCase()),+m[0])};
+const todayD=()=>{const t=new Date;return new Date(t.getFullYear(),t.getMonth(),t.getDate())};
+const ord=n=>{const s=['th','st','nd','rd'],v=n%100;return n+(s[(v-20)%10]||s[v]||s[0])};
+const HAS3=()=>!!window.THREE;
+function tween(o,vars){ // GSAP when available, small rAF fallback otherwise
+  if(window.gsap)return gsap.to(o,vars);
+  const k=Object.keys(vars).filter(x=>typeof vars[x]==='number'&&!['duration','delay'].includes(x)),f={};k.forEach(x=>f[x]=o[x]);
+  const d=(vars.duration||1)*1000,dl=(vars.delay||0)*1000;let t0=null,dead=false;
+  const st=ts=>{if(dead)return;if(t0===null)t0=ts;const e=ts-t0-dl;if(e<0)return requestAnimationFrame(st);const p=Math.min(1,e/d),q=p<.5?2*p*p:1-Math.pow(-2*p+2,2)/2;k.forEach(x=>o[x]=f[x]+(vars[x]-f[x])*q);vars.onUpdate&&vars.onUpdate();if(p<1)requestAnimationFrame(st);else vars.onComplete&&vars.onComplete()};
+  requestAnimationFrame(st);return{kill:()=>dead=true};
+}
+function toast(t){let e=$('#toast');if(!e){e=document.createElement('div');e.id='toast';document.body.appendChild(e)}e.textContent=t;e.className='show';clearTimeout(e._h);e._h=setTimeout(()=>e.className='',3800)}
+
+/* stats */
+{const seats=new Set();DATA.batches.forEach(b=>b.s.forEach(([s])=>seats.add(s)));
+ const days=new Set(DATA.batches.map(b=>b.date));
+ $('#stat').innerHTML=[[seats.size,'Students'],[DATA.batches.length,'Batches'],[2,'Labs'],[days.size,'Exam days']].map(([n,l])=>`<div><b data-n="${n}">${n}</b><small>${l}</small></div>`).join('');
+ if(window.gsap&&!RM)document.querySelectorAll('#stat b').forEach(b=>{const o={v:0};gsap.to(o,{v:+b.dataset.n,duration:1.4,delay:.4,ease:'power2.out',onUpdate:()=>b.textContent=Math.round(o.v)})});
+}
+
+let ST=null,busy=false;
+function search(){
+  const raw=$('#enr').value.replace(/\D/g,'');$('#enr').value=raw;const m=$('#msg');m.classList.remove('show');
+  if(!raw){m.textContent='Please enter your seat number (e.g. 0601).';void m.offsetWidth;m.classList.add('show');return}
+  const hits=[];A.forEach(({b,list})=>list.forEach(x=>{if(x.seat===raw||x.seat===raw.padStart(4,'0'))hits.push({b,x})}));
+  if(!hits.length){$('#result').classList.remove('show');m.innerHTML=`No practical found for seat no. <b>${esc(raw)}</b> at LJCCA (Dec 2026).<br>Please re-check the number on your hall ticket or ask the exam cell.`;void m.offsetWidth;m.classList.add('show');return}
+  hits.sort((a,b)=>pdate(a.b.date)-pdate(b.b.date));
+  try{localStorage.setItem('ljcca_seat',raw)}catch(e){}
+  $('#enr').blur();ST={seat:hits[0].x.seat,name:hits[0].x.name,hits};render();
+}
+$('#go').onclick=search;$('#enr').addEventListener('keydown',e=>{if(e.key==='Enter')search()});
+function render(){
+  const ini=ST.name.split(/\s+/).filter(Boolean).slice(0,2).map(w=>w[0]).join('');
+  $('#who').innerHTML=`<div class="avatar">${esc(ini||'?')}</div><div class="nm"><h2>${esc(ST.name)}</h2><small>Seat No. ${esc(ST.seat)}</small></div><div class="cnt">${ST.hits.length}<small>EXAM${ST.hits.length>1?'S':''}</small></div>`;
+  const td=todayD();let nx=ST.hits.findIndex(h=>pdate(h.b.date)>=td);
+  $('#exams').innerHTML=ST.hits.map(({b,x},i)=>{const d=pdate(b.date),past=d<td;
+    return `<div class="ex ${past?'past':''}" id="ex${i}" data-i="${i}" role="button" tabindex="0" style="animation-delay:${60*i}ms">
+      ${i===nx?'<span class="tag">NEXT</span>':past?'<span class="tag done">DONE</span>':''}
+      <div class="dt"><span class="dd">${String(d.getDate()).padStart(2,'0')}</span><span class="mm">${MON[d.getMonth()]} ${d.getFullYear()}</span><span class="dy">${DAYS[d.getDay()].slice(0,3)}</span></div>
+      <span class="pill ${esc(b.batch)}">Batch ${esc(b.batch)} · ${esc(b.time.split('–')[0])}</span>
+      <div class="cc">${esc(b.code)}</div><div class="ct">${esc(b.name)}</div>
+      <div class="seat"><span>Lab<b>${x.lab}</b></span><span>Batch<b>${esc(b.batch)}</b></span><span>PC<b>${x.pc??'—'}</b></span></div></div>`}).join('');
+  $('#swipe').style.display=ST.hits.length>1?'':'none';
+  $('#printSheet').innerHTML=`<div class="ph"><div style="text-align:left"><b>Seating Arrangement – Practical Exam Dec 2026</b>L J College of Computer Applications, Vastrapur, Ahmedabad</div></div>
+   <div class="st"><h2>${esc(ST.name)}</h2><span>Seat No. <b>${esc(ST.seat)}</b> · ${ST.hits.length} exam${ST.hits.length>1?'s':''}</span></div>
+   <table><thead><tr><th>#</th><th>Date</th><th>Time</th><th>Subject</th><th class="c">Batch</th><th class="c">Lab</th><th class="c">PC No.</th></tr></thead><tbody>${ST.hits.map(({b,x},i)=>`<tr><td>${i+1}</td><td>${esc(b.day)}, ${esc(b.date)}</td><td>${esc(b.time)}</td><td><b>${esc(b.code)}</b> – ${esc(b.name)}</td><td class="c">${esc(b.batch)}</td><td class="c">${x.lab}</td><td class="c s">${x.pc??'—'}</td></tr>`).join('')}</tbody></table>
+   <div class="loc">First Floor: climb the stairs, turn left at the top, then turn left again towards the labs. Lab 19 comes first and Lab 18 is right next to it. Carry your College ID Card and Hall Ticket.</div>`;
+  document.querySelectorAll('.ex').forEach(c=>{c.onclick=()=>select(+c.dataset.i,true);c.onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();select(+c.dataset.i,true)}}});
+  $('#result').classList.add('show');hintCard(nx>=0?nx:0);
+  if(window.gsap&&!RM)gsap.from('.who',{scale:.94,opacity:0,duration:.6,ease:'back.out(1.7)'});
+  setTimeout(()=>$('#who').scrollIntoView({behavior:RM?'auto':'smooth',block:'start'}),100);
+}
+function hintCard(i){
+  document.querySelectorAll('.ex').forEach(c=>{c.classList.remove('sel','hint');c.querySelector('.tapme')?.remove()});
+  const c=$('#ex'+i);c.classList.add('hint');c.insertAdjacentHTML('beforeend','<div class="tapme">👆 Tap here to see your PC</div>');
+  const r=$('#exams');setTimeout(()=>r.scrollTo({left:c.offsetLeft-r.offsetLeft-(r.clientWidth-c.offsetWidth)/2,behavior:'smooth'}),300);
+  stop3D();$('#panel').innerHTML='<div class="tapph"><span class="big">👆</span><b>Tap your exam card above</b><small>अपने exam card पर tap करें · તમારા exam card પર tap કરો</small></div>';
+}
+function select(i,scroll){
+  document.querySelectorAll('.ex').forEach(c=>{c.classList.remove('hint');c.querySelector('.tapme')?.remove();c.classList.toggle('sel',+c.dataset.i===i)});
+  const c=$('#ex'+i),r=$('#exams');r.scrollTo({left:c.offsetLeft-r.offsetLeft-(r.clientWidth-c.offsetWidth)/2,behavior:'smooth'});
+  buildPanel(i);if(scroll)setTimeout(()=>scrollToEl($('.map'),'start'),120);
+}
+let _scr=0;
+function scrollToEl(el,where){if(!el)return;cancelAnimationFrame(_scr);const y0=scrollY,t0=performance.now();
+  const go=ts=>{const p=Math.min(1,(ts-t0)/750),q=p<.5?2*p*p:1-Math.pow(-2*p+2,2)/2,r=el.getBoundingClientRect();
+    let tgt=scrollY+r.top-(where==='center'?(innerHeight-r.height)/2:12);tgt=Math.max(0,tgt);window.scrollTo(0,y0+(tgt-y0)*q);if(p<1)_scr=requestAnimationFrame(go)};
+  if(RM){el.scrollIntoView({block:where==='center'?'center':'start'});return}_scr=requestAnimationFrame(go)}
+function jstep(k){const e=$('#jstep');if(!e||e._k===k)return;e._k=k;[...e.children].forEach((d,i)=>{d.classList.toggle('done',i<k);d.classList.toggle('now',i===k)})}
+
+let VIEW3D=true;try{VIEW3D=localStorage.getItem('ljcca_3d')!=='0'}catch(e){}
+const WHERE={19:'the first lab you reach',18:'right next to Lab 19 (walk a few steps past the Lab 19 door)'};
+function buildPanel(i){
+  const {b,x}=ST.hits[i],d=pdate(b.date),lab=x.lab,pc=x.pc,u=$('#panel');
+  u.innerHTML=`<div class="full"><b>${esc(b.code)}</b> – ${esc(b.name)}<br>${DAYS[d.getDay()]}, ${String(d.getDate()).padStart(2,'0')} ${MON[d.getMonth()]} ${d.getFullYear()} · Batch ${esc(b.batch)} · ${esc(b.time)}</div>
+   <div class="jstep" id="jstep"><div><i>🪜</i>Stairs</div><div><i>🚪</i>Lab ${lab}</div><div><i>💻</i>PC ${pc??'—'}</div><div><i>✅</i>Seated</div></div>
+   <div class="loc"><span>📍</span><div><b>First Floor → Lab ${lab}</b>: climb the stairs, turn <b>left</b> at the top, then turn <b>left</b> again towards the labs. Lab ${lab} is ${WHERE[lab]}.</div></div>
+   <div class="mapbar"><span>First Floor – way to Lab ${lab}</span><button class="btn2" style="padding:5px 12px;font-size:12px" data-3></button></div>
+   <div class="svgwrap floor"><svg class="fsvg" viewBox="0 0 360 300" xmlns="http://www.w3.org/2000/svg"></svg></div><div class="g3 floor3"></div>
+   <div style="height:12px"></div>
+   <div class="chips"><div class="chip"><small>Lab</small><b>${lab}</b></div><div class="chip"><small>Batch</small><b>${esc(b.batch)}</b></div><div class="chip hl"><small>PC No.</small><b>${pc??'—'}</b></div></div>
+   <div class="mapbar"><span class="rl">Lab ${lab} layout</span><button class="btn2" style="padding:5px 12px;font-size:12px" data-z>🔍 Zoom</button></div>
+   <div class="svgwrap room"></div><div class="g3 room3"></div>
+   <div class="legend"><span><em style="background:linear-gradient(135deg,#F59E0B,#F97316)"></em>Your PC</span><span><em style="background:#fff;border:1px solid #AAB6CC"></em>Other PC</span><span><em style="background:#E7ECF3"></em>Closed PC</span></div>
+   <div class="steps">${[`Climb the stairs to the <b>First Floor</b>. At the top, turn <b>LEFT</b> (lobby side).`,`Walk ahead and turn <b>LEFT</b> again towards the labs: <b>Lab 19</b> comes first, <b>Lab 18</b> is right next to it.`,`Enter <b>Lab ${lab}</b> and follow the walk on the map to <b>PC ${pc??'—'}</b>.`,`Sit at <b>PC ${pc??'—'}</b> – the PC number is pasted on the desk. Batch <b>${esc(b.batch)}</b> · ${esc(b.time)}.`].map((t,k)=>`<div class="step" style="animation-delay:${450+160*k}ms"><i>${k+1}</i><div>${t}</div></div>`).join('')}</div>
+   <div class="btns"><button class="btn2" data-r>▶ Replay</button><button class="btn2 solid" data-p>🖨 Print my PC list</button></div>`;
+  if(window.gsap&&!RM){gsap.from(u.querySelectorAll('.chip'),{scale:.5,opacity:0,duration:.6,stagger:.1,delay:.2,ease:'back.out(2)'});
+    const pb=u.querySelector('.chip.hl b');if(pc){const o={v:Math.max(1,pc-25)};gsap.to(o,{v:pc,duration:1.2,delay:.3,ease:'power3.out',onUpdate:()=>pb.textContent=Math.round(o.v)})}}
+  const room2=u.querySelector('.svgwrap.room'),zb=u.querySelector('[data-z]'),rl=u.querySelector('.rl');
+  const use3=()=>VIEW3D&&HAS3()&&G3.ok;
+  const run=()=>{stop3D();clearTimeout(window._scT);const t=use3();u.classList.toggle('m3',t);zb.style.display=t?'none':'';
+    rl.textContent=t?`Lab ${lab} – walk from the door to PC ${pc??''}`:`Lab ${lab} layout`;u.querySelector('[data-3]').textContent=t?'▭ 2D view':'🧊 3D view';
+    let dur;
+    if(t){try{dur=floor3(u.querySelector('.floor3'),lab);room3(u.querySelector('.room3'),lab,pc,dur)}catch(err){console.error(err);G3.ok=false;return run()}}
+    else{dur=floor2D(u.querySelector('.fsvg'),lab);room2.innerHTML=svgLab(lab,new Map(),pc);walk2(room2.querySelector('svg'),dur+400)}
+    window._scT=setTimeout(()=>scrollToEl(t?u.querySelector('.room3'):room2,'center'),dur);};
+  u.querySelector('[data-3]').onclick=()=>{if(use3())VIEW3D=false;else{VIEW3D=true;if(!HAS3()){toast('3D could not load on this device. Showing 2D view.');VIEW3D=false}else if(!G3.ok){G3.ok=G3.detect();if(!G3.ok){toast('3D view is not supported on this phone. Showing 2D view.');VIEW3D=false}}}
+    try{localStorage.setItem('ljcca_3d',VIEW3D?'1':'0')}catch(e){}run()};
+  u.querySelector('[data-r]').onclick=()=>{run();scrollToEl($('.map'),'start')};
+  u.querySelector('[data-p]').onclick=()=>{document.body.classList.remove('pcell');try{window.print()}catch(e){}};
+  zb.onclick=()=>{room2.classList.toggle('zoom');zb.textContent=room2.classList.contains('zoom')?'↺ Fit':'🔍 Zoom'};
+  run();
+}
+
+/* ---------- 2D fallback ---------- */
+/* First floor (from the sketch): labs along the top wall (Lab 18 left, Lab 19 right), hall in front of them,
+   stairwell below-left, the flight comes up from left to right, lobby on the right. Units ~ metres. */
+const FL={labs:{18:{x0:0,x1:11.6,door:10.4},19:{x0:11.6,x1:20.2,door:12.9}},labD:7.2,hall:[7.2,12],W:27,H:24,
+  flight:{x0:10,n:14,run:.6,rise:.214,z0:17.6,z1:20.6}};
+function floorPts(lab){const f=FL.flight,zc=(f.z0+f.z1)/2,P=[[f.x0-.6,-3,zc]];
+  for(let i=0;i<f.n;i++)P.push([f.x0+(i+.9)*f.run,-3+(i+1)*f.rise,zc]);
+  const dx=FL.labs[lab].door;P.push([20.6,0,zc],[22,0,zc-.6],[22,0,10.4],[21.2,0,9.6],[dx,0,9.6],[dx,0,7.4],[dx,0,6]);return P}
+function floor2D(svg,lab){
+  const X=x=>22+x*11.4,Y=z=>14+z*11,NS='http://www.w3.org/2000/svg';
+  const e=(t,a,p)=>{const n=document.createElementNS(NS,t);for(const k in a)n.setAttribute(k,a[k]);(p||svg).appendChild(n);return n},tx=(x,y,s,a)=>{const n=e('text',Object.assign({x,y,'text-anchor':'middle','font-family':'Poppins,Arial'},a));n.textContent=s;return n};
+  svg.innerHTML='';e('rect',{x:2,y:2,width:356,height:296,rx:12,fill:'#F8FAFF'});
+  e('rect',{x:X(0),y:Y(7.2),width:X(27)-X(0),height:Y(12)-Y(7.2),fill:'#CFE3D2'});
+  e('rect',{x:X(20.2),y:Y(0),width:X(27)-X(20.2),height:Y(24)-Y(0),fill:'#E6EBF3'});
+  e('rect',{x:X(9.6),y:Y(12),width:X(20.2)-X(9.6),height:Y(24)-Y(12),fill:'#EEF2F9'});
+  tx(X(23.6),Y(15),'LOBBY',{'font-size':8,fill:'#9AA6BF','font-weight':700,'letter-spacing':1.5});
+  for(const n of[18,19]){const L=FL.labs[n],on=n===lab;e('rect',{x:X(L.x0),y:Y(0),width:X(L.x1)-X(L.x0),height:Y(7.2)-Y(0),rx:4,fill:on?'#FFF3DC':'#fff',stroke:on?'#F59E0B':'#94A3B8','stroke-width':on?3:2});
+    e('line',{x1:X(L.door-.6),y1:Y(7.2),x2:X(L.door+.6),y2:Y(7.2),stroke:on?'#10B981':'#F8FAFF','stroke-width':5});
+    tx((X(L.x0)+X(L.x1))/2,Y(2.6),'LAB',{'font-size':9,fill:on?'#B45309':'#7C8AA5','font-weight':600});tx((X(L.x0)+X(L.x1))/2,Y(5.6),String(n),{'font-size':28,fill:on?'#F97316':'#46557A','font-weight':800})}
+  e('rect',{x:X(0),y:Y(12),width:X(9.6)-X(0),height:Y(21.6)-Y(12),fill:'#EDE3D4',stroke:'#94A3B8','stroke-width':1});tx(X(4.8),Y(16.6),'STAIRWELL',{'font-size':7,fill:'#7C8AA5','font-weight':600});
+  const f=FL.flight;for(let i=0;i<f.n;i++)e('rect',{x:X(f.x0+i*f.run),y:Y(f.z0),width:X(f.run)-X(0),height:Y(f.z1)-Y(f.z0),fill:`hsl(32,28%,${62+2.2*i}%)`,stroke:'#94A3B8','stroke-width':.6});
+  tx(X(14.2),Y(22.4),'STAIRS ↑ (from ground floor)',{'font-size':7.5,fill:'#5B4630','font-weight':700});
+  tx(X(5),Y(23.3),'FIRST FLOOR',{'font-size':9,fill:'#0B2A5B','font-weight':800,'letter-spacing':1});
+  const P=floorPts(lab),d='M'+P.map(p=>X(p[0]).toFixed(1)+','+Y(p[2]).toFixed(1)).join(' L');
+  e('path',{d,fill:'none',stroke:'rgba(245,158,11,.18)','stroke-width':8,'stroke-linecap':'round','stroke-linejoin':'round'});
+  e('path',{class:'route',d,fill:'none',stroke:'#F59E0B','stroke-width':3,'stroke-linecap':'round','stroke-linejoin':'round'});
+  const w=e('g',{class:'walker',style:'display:none'});e('ellipse',{cx:0,cy:4,rx:8,ry:3.5,fill:'rgba(0,0,0,.25)'},w);e('circle',{r:8.5,cy:-10,fill:'#0B2A5B',stroke:'#fff','stroke-width':2},w);const t=e('text',{y:-7,'text-anchor':'middle','font-size':7,fill:'#fff','font-weight':700,'font-family':'Poppins,Arial'},w);t.textContent='You';
+  walk2(svg,200,2800,()=>jstep(0),()=>jstep(1));return 3200;
+}
+function walk2(svg,delay,dur,onStart,onEnd){
+  const p=svg&&svg.querySelector('.route'),w=svg&&svg.querySelector('.walker');if(!p)return;
+  const L=p.getTotalLength();dur=dur||Math.max(1800,L*3);p.style.strokeDasharray=L;const tok={};svg._tok=tok;
+  const place=f=>{p.style.strokeDashoffset=L*(1-f);if(w){const q=p.getPointAtLength(L*f);w.style.display='';w.setAttribute('transform',`translate(${q.x} ${q.y})`)}};
+  if(RM){place(1);onStart&&onStart();onEnd&&onEnd();if(!onEnd)jstep(4);return}
+  p.style.strokeDashoffset=L;let t0=null,st=false;
+  const step=ts=>{if(svg._tok!==tok)return;if(t0===null)t0=ts;const e=ts-t0-delay;if(e<0)return requestAnimationFrame(step);if(!st){st=true;onStart?onStart():jstep(1)}
+    const f=Math.min(1,e/dur),q=f<.5?2*f*f:1-Math.pow(-2*f+2,2)/2;place(q);if(!onStart)jstep(f<.6?1:f<1?2:4);if(f<1)requestAnimationFrame(step);else onEnd&&onEnd()};
+  requestAnimationFrame(step);
+}
+
+/* ================= 3D (three.js + GSAP) ================= */
+const G3={scenes:[],ok:false};
+G3.detect=function(){try{if(!window.WebGLRenderingContext)return false;const c=document.createElement('canvas'),g=c.getContext('webgl')||c.getContext('experimental-webgl');if(!g)return false;const x=g.getExtension('WEBGL_lose_context');x&&x.loseContext();return true}catch(e){return false}};
+G3.ok=G3.detect();
+function stop3D(){G3.scenes.forEach(s=>{s.dead=true;cancelAnimationFrame(s.raf);(s.tws||[]).forEach(t=>t&&t.kill&&t.kill());try{s.renderer.dispose();s.renderer.forceContextLoss()}catch(e){}s.el&&(s.el.innerHTML='')});G3.scenes=[]}
+const T3=()=>window.THREE;
+function txCanvas(w,h,draw){const c=document.createElement('canvas');c.width=w;c.height=h;draw(c.getContext('2d'),w,h);const t=new(T3().CanvasTexture)(c);t.anisotropy=4;if(T3().sRGBEncoding)t.encoding=T3().sRGBEncoding;return t}
+function rr(g,x,y,w,h,r){g.beginPath();g.moveTo(x+r,y);g.arcTo(x+w,y,x+w,y+h,r);g.arcTo(x+w,y+h,x,y+h,r);g.arcTo(x,y+h,x,y,r);g.arcTo(x,y,x+w,y,r);g.closePath()}
+function labelSprite(text,o){o=Object.assign({fs:56,fg:'#fff',bg:'#0B2A5B',h:1,pad:26},o||{});const f=`700 ${o.fs}px Poppins, Arial, sans-serif`,m=document.createElement('canvas').getContext('2d');m.font=f;
+  const w=Math.ceil(m.measureText(text).width)+2*o.pad,h=Math.ceil(o.fs*1.5),t=txCanvas(w,h,g=>{if(o.bg){g.fillStyle=o.bg;rr(g,2,2,w-4,h-4,h/2.6);g.fill()}g.font=f;g.fillStyle=o.fg;g.textAlign='center';g.textBaseline='middle';g.fillText(text,w/2,h/2+2)});
+  const s=new(T3().Sprite)(new(T3().SpriteMaterial)({map:t,depthTest:false,transparent:true}));s.renderOrder=10;s.scale.set(o.h*w/h,o.h,1);return s}
+function flatText(text,w,h,o){o=Object.assign({fs:80,fg:'#14213D',bg:null,bold:800,rot:0},o||{});const t=txCanvas(256,128,(g,W,H)=>{if(o.bg){g.fillStyle=o.bg;rr(g,4,4,W-8,H-8,18);g.fill()}g.font=`${o.bold} ${o.fs}px Poppins, Arial, sans-serif`;g.fillStyle=o.fg;g.textAlign='center';g.textBaseline='middle';g.fillText(text,W/2,H/2+4)});
+  const m=new(T3().Mesh)(new(T3().PlaneGeometry)(w,h),new(T3().MeshBasicMaterial)({map:t,transparent:true}));m.rotation.set(-Math.PI/2,0,o.rot);return m}
+function box(w,h,d,color,extra){const T=T3(),m=new T.Mesh(new T.BoxGeometry(w,h,d),new T.MeshLambertMaterial(Object.assign({color},extra||{})));return m}
+function person(){const T=T3(),g=new T.Group,mat=new T.MeshLambertMaterial({color:0x0B2A5B});
+  const b=new T.Mesh(new T.CylinderGeometry(.2,.26,1.05,16),mat);b.position.y=.72;g.add(b);
+  const h=new T.Mesh(new T.SphereGeometry(.2,20,16),new T.MeshLambertMaterial({color:0xF2C9A0}));h.position.y=1.45;g.add(h);
+  const hair=new T.Mesh(new T.SphereGeometry(.205,20,16,0,Math.PI*2,0,Math.PI/2),new T.MeshLambertMaterial({color:0x1F2937}));hair.position.y=1.47;g.add(hair);
+  const bag=box(.3,.38,.14,0xF97316);bag.position.set(0,.85,-.24);g.add(bag);
+  const y=labelSprite('YOU',{h:.34,bg:'#F97316'});y.position.y=2.05;g.add(y);
+  const sh=new T.Mesh(new T.CircleGeometry(.32,24),new T.MeshBasicMaterial({color:0,transparent:true,opacity:.18}));sh.rotation.x=-Math.PI/2;sh.position.y=.012;g.add(sh);return g}
+function pathLen(P){let L=0;for(let i=1;i<P.length;i++)L+=P[i].distanceTo(P[i-1]);return L}
+function pathAt(P,d){for(let i=1;i<P.length;i++){const s=P[i].distanceTo(P[i-1]);if(d<=s||i===P.length-1){const a=s?Math.min(1,d/s):1;return{p:P[i-1].clone().lerp(P[i],a),dir:P[i].clone().sub(P[i-1]),i}}d-=s}return{p:P[P.length-1].clone(),dir:new(T3().Vector3)(0,0,1),i:P.length-1}}
+function trail(P,color){const T=T3(),g=new T.BufferGeometry().setFromPoints(P.map(p=>new T.Vector3(p.x,p.y+.06,p.z))),l=new T.Line(g,new T.LineDashedMaterial({color,dashSize:.35,gapSize:.22}));l.computeLineDistances();l.geometry.setDrawRange(0,0);return l}
+function makeStage(el,aspect,bg){
+  const T=T3();el.innerHTML='';const w=el.clientWidth||340,h=Math.round(w*aspect),R=new T.WebGLRenderer({antialias:true,powerPreference:'low-power'});
+  R.setPixelRatio(Math.min(devicePixelRatio||1,1.6));R.setSize(w,h);if(T.sRGBEncoding)R.outputEncoding=T.sRGBEncoding;el.appendChild(R.domElement);
+  const cap=document.createElement('div');cap.className='cap3';el.appendChild(cap);
+  const S=new T.Scene;S.background=new T.Color(bg);S.fog=new T.Fog(bg,60,140);S.add(new T.HemisphereLight(0xffffff,0xB9C3D6,.9));
+  const sun=new T.DirectionalLight(0xffffff,.65);sun.position.set(-8,18,-6);S.add(sun);
+  const cam=new T.PerspectiveCamera(48,w/h,.1,300);
+  const st={el,renderer:R,scene:S,cam,raf:0,dead:false,t0:performance.now(),onFrame:null,tws:[],cap,_c:'',
+    say(t){if(t===this._c)return;this._c=t;cap.classList.remove('on');setTimeout(()=>{cap.textContent=t;cap.classList.add('on')},120)}};
+  R.domElement.addEventListener('webglcontextlost',e=>{e.preventDefault();if(!st.dead){G3.ok=false;toast('Switched to 2D view.');}},false);
+  const loop=ts=>{if(st.dead)return;st.raf=requestAnimationFrame(loop);const r=el.getBoundingClientRect();if(r.bottom<-50||r.top>innerHeight+50)return;st.onFrame&&st.onFrame((ts-st.t0)/1000);R.render(S,cam)};
+  st.raf=requestAnimationFrame(loop);G3.scenes.push(st);return st}
+
+/* ---------- 3D: first floor walk ---------- */
+function floor3(el,lab){
+  const T=T3(),st=makeStage(el,.8,0xE9EEF6),S=st.scene,cam=st.cam,V=(x,y,z)=>new T.Vector3(x,y,z),f=FL.flight,zc=(f.z0+f.z1)/2;
+  const base=box(44,.3,40,0xD4DBE6);base.position.set(13.5,-3.35,12);S.add(base);
+  const slab=(x0,x1,z0,z1,c,y=0)=>{const m=box(x1-x0,.12,z1-z0,c);m.position.set((x0+x1)/2,y-.06,(z0+z1)/2);S.add(m);return m};
+  slab(0,20.2,7.2,12,0x3F7D4A);slab(20.2,27,0,24,0xDDE3EC);slab(9.6,20.2,12,f.z0,0xE4E9F1);slab(9.6,20.2,f.z1,24,0xE4E9F1);slab(0,9.6,12,21.6,0xE7DED0);
+  const lf={};for(const n of[18,19]){const L=FL.labs[n];lf[n]=slab(L.x0,L.x1,0,7.2,n===lab?0xFFE3B8:0xF1F4F9)}
+  const wall=(x0,z0,x1,z1,h=1.3,c=0xDCDFE6)=>{const L=Math.hypot(x1-x0,z1-z0);if(L<.05)return;const m=box(Math.abs(x1-x0)>.01?L:.2,h,Math.abs(z1-z0)>.01?L:.2,c);m.position.set((x0+x1)/2,h/2,(z0+z1)/2);S.add(m);return m};
+  wall(0,0,20.2,0);wall(0,0,0,21.6);wall(11.6,0,11.6,7.2);wall(20.2,0,20.2,7.2);wall(27,0,27,24);
+  const d18=FL.labs[18].door,d19=FL.labs[19].door;
+  wall(0,7.2,d18-.6,7.2);wall(d18+.6,7.2,d19-.6,7.2);wall(d19+.6,7.2,20.2,7.2);
+  wall(0,12,9.6,12);wall(9.6,12,9.6,f.z0);wall(0,21.6,9.6,21.6);
+  // stair rails along the flight
+  const r1=box(f.n*f.run,.9,.08,0x374151);r1.position.set(f.x0+f.n*f.run/2,-1.2,f.z0);r1.rotation.z=Math.atan2(3,f.n*f.run);S.add(r1);
+  const r2=r1.clone();r2.position.z=f.z1;S.add(r2);
+  // doors with 18 / 19 plates (doors are next to each other, like the photo)
+  for(const n of[18,19]){const dx=FL.labs[n].door,dr=box(1.1,1.25,.07,0xC8A46E);dr.position.set(dx+(n===18?-.25:.25),.63,6.8);dr.rotation.y=n===18?1.1:-1.1;S.add(dr);
+    const pl=labelSprite(String(n),{h:.5,bg:n===lab?'#F97316':'#0B2A5B'});pl.position.set(dx,1.8,7.4);S.add(pl);
+    const L=FL.labs[n];for(let r=0;r<3;r++)for(let c=0;c<Math.floor((L.x1-L.x0-1)/1.6);c++){const d=box(1.3,.55,.55,n===lab?0xF6C27A:0xC9D2E0);d.position.set(L.x0+1.2+c*1.6,.28,1.2+r*1.8);S.add(d)}
+    const sp=labelSprite('LAB '+n,{h:n===lab?1.25:.95,bg:n===lab?'#F97316':'#46557A'});sp.position.set((L.x0+L.x1)/2,3.1,3.4);S.add(sp)}
+  const nb=box(2.6,.9,.08,0x4B4033);nb.position.set(16.5,1.15,7.1);S.add(nb);
+  // the flight: from the ground floor, going up from left to right
+  for(let i=0;i<f.n;i++){const h=(i+1)*f.rise,st_=box(f.run,h+.2,f.z1-f.z0,i%2?0x9C7B5B:0xB08A63);st_.position.set(f.x0+(i+.5)*f.run,-3.2+(h+.2)/2,zc);S.add(st_)}
+  // upper flight inside the stairwell (to second floor) – decor
+  for(let i=0;i<10;i++){const h=(i+1)*.3,u=box(.75,h,2.6,0xA8A29E);u.position.set(9-(i+.5)*.75,h/2,13.6);S.add(u)}
+  const up2=labelSprite('to 2nd floor',{h:.45,bg:'#94A3B8'});up2.position.set(5,3.6,13.6);S.add(up2);
+  const sl=labelSprite('STAIRS ↑',{h:.6,bg:'#64748B'});sl.position.set(13.5,.9,zc);S.add(sl);
+  const lob=flatText('LOBBY',3,1.1,{fs:56,fg:'#9AA6BF',bold:700,rot:Math.PI/2});lob.position.set(24.2,.02,17);S.add(lob);
+  const ff=labelSprite('FIRST FLOOR',{h:.7,bg:'#0B2A5B'});ff.position.set(23.6,2.6,4);S.add(ff);
+  const P=floorPts(lab).map(p=>V(p[0],p[1],p[2])),L=pathLen(P),line=trail(P,0xF59E0B);S.add(line);
+  const me=person();me.scale.setScalar(1.3);me.position.copy(P[0]);S.add(me);
+  const end=P[P.length-1],ring=new T.Mesh(new T.RingGeometry(.6,.8,32),new T.MeshBasicMaterial({color:0xF59E0B,transparent:true,opacity:0,side:T.DoubleSide}));ring.rotation.x=-Math.PI/2;ring.position.set(end.x,.03,end.z);S.add(ring);
+  const seg=k=>pathLen(P.slice(0,k+1)),n=f.n,dTop=seg(n+1),dTurn1=seg(n+3),dTurn2=seg(n+4),dDoor=seg(n+6);
+  const camP=V(13.5,26,36),camT=V(13.5,-1,11);cam.position.copy(camP);cam.lookAt(camT);
+  const W={p:0},DUR=6.8,DEL=.5;let done=false;
+  st.tws.push(tween(W,{p:1,duration:DUR,delay:DEL,ease:'power1.inOut',onComplete:()=>{done=true}}));
+  st.onFrame=t=>{const d=L*W.p,{p,dir}=pathAt(P,d);me.position.copy(p);if(dir.lengthSq()>1e-6)me.rotation.y=Math.atan2(dir.x,dir.z);
+    if(W.p>0&&W.p<1)me.position.y+=.05*Math.abs(Math.sin(t*9));
+    let c=1,acc=0;for(;c<P.length;c++){const s=P[c].distanceTo(P[c-1]);if(acc+s>d)break;acc+=s}line.geometry.setDrawRange(0,Math.min(P.length,c+1));
+    if(W.p<=0)st.say('🏢 First Floor · Lab 18 & Lab 19');else if(d<dTop)st.say('⬆️ Seedhi chadhiye');else if(d<dTurn1)st.say('⬅️ Upar aakar left mudiye');else if(d<dTurn2)st.say('🚶 Lobby se aage chaliye');else if(d<dDoor)st.say(lab===19?'⬅️ Left: pehle Lab 19 ka door':'⬅️ Left: Lab 19 ke baad Lab 18 ka door');else st.say(`🚪 Lab ${lab} · andar chaliye`);
+    jstep(W.p<1?0:1);
+    const tp=V(p.x+2,Math.max(p.y,0)+9.5,p.z+10.5),tl=V(p.x,p.y,p.z-1.5);
+    if(W.p>0){cam.position.lerp(tp,.04);camT.lerp(tl,.06)}cam.lookAt(camT);
+    if(done){const e=(t%1);ring.material.opacity=.9*(1-e);ring.scale.setScalar(1+e*1.4);lf[lab].material.color.setHSL(.09,1,.8+.06*Math.sin(t*5))}};
+  return (DEL+DUR)*1000+500;
+}
+
+/* ---------- 3D: inside the lab ---------- */
+function room3(el,lab,pc,startMs){
+  const T=T3(),st=makeStage(el,.7,0xEEF2F9),S=st.scene,cam=st.cam,V=(x,y,z)=>new T.Vector3(x,y,z),k=.02;
+  const Lw=990*k,Ld=540*k,cells=lab===18?L18:L19,closed=new Set(lab===18?CFG.lab18.closed:CFG.lab19.closed);
+  const fl=box(Lw,.1,Ld,0xF4F1EA);fl.position.set(Lw/2,-.05,Ld/2);S.add(fl);
+  const grid=new T.GridHelper(Math.max(Lw,Ld),40,0xE2E6EE,0xE2E6EE);grid.position.set(Lw/2,.003,Ld/2);S.add(grid);
+  const outside=box(8,.1,Ld+6,0x3F7D4A);outside.position.set(-4,-.05,Ld/2);S.add(outside);
+  const wall=(x0,z0,x1,z1)=>{const L=Math.hypot(x1-x0,z1-z0);const m=box(Math.abs(x1-x0)>.01?L:.18,1.25,Math.abs(z1-z0)>.01?L:.18,0xDCE1EA);m.position.set((x0+x1)/2,.62,(z0+z1)/2);S.add(m)};
+  const dz=lab===18?[420*k,516*k]:[60*k,156*k];
+  wall(0,0,Lw,0);wall(0,Ld,Lw,Ld);wall(Lw,0,Lw,Ld);wall(0,0,0,dz[0]);wall(0,dz[1],0,Ld);
+  const mat=new T.Mesh(new T.PlaneGeometry(1.2,dz[1]-dz[0]),new T.MeshBasicMaterial({color:0x10B981,transparent:true,opacity:.85}));mat.rotation.x=-Math.PI/2;mat.position.set(.7,.01,(dz[0]+dz[1])/2);S.add(mat);
+  const ds=labelSprite('DOOR',{h:.45,bg:'#10B981'});ds.position.set(-.3,1.7,(dz[0]+dz[1])/2);S.add(ds);
+  let tgt=null;
+  cells.forEach(c=>{const cx=(c.x+c.w/2)*k,cz=(c.y+c.h/2)*k,w=c.w*k*.88,d=c.h*k*.8,me=c.p===pc,off=closed.has(c.p);
+    const top=box(w,.06,d,me?0xF97316:off?0xC5CCD8:0xFFFFFF);top.position.set(cx,.75,cz);S.add(top);
+    const leg=box(w*.92,.7,.06,0x9AA6BF);leg.position.set(cx,.36,cz-d*.35);S.add(leg);
+    const mon=box(w*.42,.34,.05,off?0x6B7280:0x1F2937,me?{emissive:0xF97316,emissiveIntensity:.5}:{});mon.position.set(cx,.98,cz-d*.25);S.add(mon);
+    const lbl=flatText('PC '+c.p,w*.9,w*.45,{fs:70,fg:me?'#fff':off?'#7C8AA5':'#0B2A5B',bold:800});lbl.position.set(cx,.785,cz+d*.15);S.add(lbl);
+    if(off){const x=flatText('✕',.5,.5,{fs:90,fg:'#EF4444'});x.position.set(cx+w*.35,.79,cz+d*.15);S.add(x)}
+    if(me)tgt={x:cx,z:cz,c}});
+  const rp=labPath(lab,pc)||'';const nums=rp.match(/[MHV]\s*-?[\d.]+(\s+-?[\d.]+)?/g)||[];let cx=0,cy=0;const pts=[];
+  nums.forEach(tk=>{const t=tk[0],v=tk.slice(1).trim().split(/\s+/).map(Number);if(t==='M'){cx=v[0];cy=v[1]}else if(t==='H')cx=v[0];else cy=v[0];pts.push(V(cx*k,0,cy*k))});
+  if(pts.length)pts.unshift(V(-2.2,0,pts[0].z));
+  const P=pts.length?pts:[V(-2,0,(dz[0]+dz[1])/2),V(1,0,(dz[0]+dz[1])/2)],L=pathLen(P),line=trail(P,0xF97316);S.add(line);
+  const me=person();me.position.copy(P[0]);me.visible=false;S.add(me);
+  let arrow=null,ring=null;
+  if(tgt){arrow=new T.Mesh(new T.ConeGeometry(.25,.55,20),new T.MeshLambertMaterial({color:0xF97316,emissive:0xF97316,emissiveIntensity:.4}));arrow.rotation.x=Math.PI;arrow.position.set(tgt.x,2.3,tgt.z);S.add(arrow);
+    const sp=labelSprite('PC '+pc,{h:.55,bg:'#F97316'});sp.position.set(tgt.x,3,tgt.z);S.add(sp);
+    ring=new T.Mesh(new T.RingGeometry(.55,.72,32),new T.MeshBasicMaterial({color:0xF97316,transparent:true,opacity:0,side:T.DoubleSide}));ring.rotation.x=-Math.PI/2;ring.position.set(tgt.x,.02,tgt.z);S.add(ring)}
+  // confetti
+  const CN=80,conf=new T.InstancedMesh(new T.PlaneGeometry(.12,.07),new T.MeshBasicMaterial({side:T.DoubleSide}),CN),CD=[],cols=[0xF97316,0xF59E0B,0x10B981,0x3B82F6,0xEC4899,0x8B5CF6],M4=new T.Matrix4,Q=new T.Quaternion,E=new T.Euler,SC=new T.Vector3(1,1,1);
+  for(let i=0;i<CN;i++){CD.push([(Math.random()-.5)*2.6,3+Math.random()*2.4,(Math.random()-.5)*2.6,Math.random()*6,Math.random()*6]);conf.setColorAt(i,new T.Color(cols[i%6]))}conf.visible=false;S.add(conf);
+  const ov=V(Lw/2,Lw*.62+3,Ld+Lw*.42),ovT=V(Lw/2,0,Ld*.45);cam.position.copy(ov);cam.lookAt(ovT);
+  const W={p:0},C={f:0},camT=ovT.clone(),dur=Math.max(3.4,L*.32),del=startMs/1000+.6;let phase=0,tEnd=0;
+  st.tws.push(tween(W,{p:1,duration:dur,delay:del+1.4,ease:'power1.inOut',onStart:()=>{phase=1},onComplete:()=>{phase=2}}));
+  if(window.gsap)st.tws.push(gsap.to(C,{f:1,duration:1.4,delay:del,ease:'power2.inOut'}));else st.tws.push(tween(C,{f:1,duration:1.4,delay:del}));
+  let dirS=V(1,0,0);
+  st.onFrame=t=>{
+    const d=L*W.p,{p,dir}=pathAt(P,d);me.position.copy(p);me.visible=C.f>0;if(dir.lengthSq()>1e-6){dirS.lerp(dir.clone().normalize(),.12).normalize();me.rotation.y=Math.atan2(dirS.x,dirS.z)}
+    if(phase===1)me.position.y+=.04*Math.abs(Math.sin(t*9));
+    let c=1,acc=0;for(;c<P.length;c++){const s=P[c].distanceTo(P[c-1]);if(acc+s>d)break;acc+=s}line.geometry.setDrawRange(0,Math.min(P.length,c+1));
+    if(phase<2){const follow=V(p.x-dirS.x*3.6,3.4,p.z-dirS.z*3.6),look=V(p.x+dirS.x*2.6,.4,p.z+dirS.z*2.6);cam.position.copy(ov.clone().lerp(follow,C.f));camT.copy(ovT.clone().lerp(look,C.f))}
+    else{if(!tEnd){tEnd=t;if(window.gsap&&tgt){const from=cam.position.clone(),to=V(tgt.x+3.2,6.2,tgt.z+5.2),o={q:0},lt=camT.clone();st.tws.push(gsap.to(o,{q:1,duration:2.2,ease:'power2.inOut',onUpdate:()=>{cam.position.copy(from.clone().lerp(to,o.q));camT.copy(lt.clone().lerp(V(tgt.x,.6,tgt.z),o.q))}}))}else if(tgt){cam.position.set(tgt.x+3.2,6.2,tgt.z+5.2);camT.set(tgt.x,.6,tgt.z)}}}
+    cam.lookAt(camT);
+    if(arrow){arrow.position.y=2.25+.12*Math.sin(t*4);arrow.rotation.y=t*2}
+    if(phase===2&&ring){const e=((t-tEnd)*1.2)%1;ring.material.opacity=.9*(1-e);ring.scale.setScalar(1+e*1.6)}
+    if(phase===2&&tgt&&t-tEnd<3.2){conf.visible=true;const e=t-tEnd;for(let i=0;i<CN;i++){const q=CD[i];E.set(q[3]+e*3,q[4]+e*2,0);Q.setFromEuler(E);M4.compose(V(tgt.x+q[0]*(1+e*.4),Math.max(.1,q[1]-e*e*1.1),tgt.z+q[2]*(1+e*.4)),Q,SC);conf.setMatrixAt(i,M4)}conf.instanceMatrix.needsUpdate=true}else conf.visible=false;
+    if(C.f<=0)st.say(`👀 Lab ${lab} · door se andar ka view`);else if(phase===0)st.say(`🚪 Lab ${lab} · Door`);else if(phase===1)st.say(W.p<.7?`🚶 PC ${pc} ki taraf chaliye`:`💻 PC ${pc} · bas pahunch gaye`);else st.say(t-tEnd<2.2?'✅ Aapki PC mil gayi!':`🎉 PC ${pc} · All the best!`);
+    if(C.f>0)jstep(phase===0?1:phase===1?(W.p<.6?1:2):4);
+  };
+}
+
+try{const s=localStorage.getItem('ljcca_seat');if(s)$('#enr').value=s}catch(e){}
+
+/* ---------- exam cell ---------- */
+let cur=0;
+const parseList=s=>[...new Set(String(s).split(/[^0-9]+/).filter(Boolean).map(Number))].sort((a,b)=>a-b);
+function fillCfg(){$('#c18').value=CFG.lab18.closed.join(', ');$('#n18').value=CFG.lab18.take;$('#c19').value=CFG.lab19.closed.join(', ')}
+function readCfg(){CFG={lab18:{closed:parseList($('#c18').value).filter(p=>p<=70),take:Math.max(0,+$('#n18').value||0)},lab19:{closed:parseList($('#c19').value).filter(p=>p>=71&&p<=136)}};
+  try{localStorage.setItem('ljcca-lab-cfg-v2',JSON.stringify(CFG))}catch(e){}A=alloc();drawCell();search($('#q').value)}
+['#c18','#n18','#c19'].forEach(s=>$(s).addEventListener('change',readCfg));
+function drawCell(){
+  if(cur>=A.length)cur=0;
+  $('#chips').innerHTML=A.map(({b},i)=>`<button class="bchip" data-i="${i}" aria-pressed="${i===cur}"><b>${esc(b.day.slice(0,3))} ${esc(b.date.replace(/ \d{4}$/,''))} · ${esc(b.batch)}</b><br>${esc(b.code)} · ${esc(b.time)}</button>`).join('');
+  $('#chips').querySelectorAll('.bchip').forEach(c=>c.onclick=()=>{cur=+c.dataset.i;drawCell()});
+  const a=A[cur];if(!a)return;
+  const n18=a.list.filter(x=>x.lab===18).length,n19=a.list.length-n18;
+  $('#stats').innerHTML=`<div><b>${a.list.length}</b>students</div><div><b>${n18}</b>in Lab 18</div><div><b>${n19}</b>in Lab 19</div><div><b>${a.spare18.length}</b>spare in Lab 18${a.spare18.length?` <span class="muted">(PC ${a.spare18.join(', ')})</span>`:''}</div>`+
+    (a.short19?`<div class="warn">${a.short19} students have no PC in Lab 19. Increase the Lab 18 count or open more PCs.</div>`:`<div><b>${a.free19}</b>spare in Lab 19</div>`);
+  const m18=new Map(),m19=new Map();a.list.forEach(x=>{if(x.pc!=null)(x.lab===18?m18:m19).set(x.pc,x.seat)});
+  $('#adm18').innerHTML=svg18(m18);$('#adm19').innerHTML=svg19(m19);
+  $('#tb').innerHTML=a.list.map((x,i)=>`<tr><td class="n">${i+1}</td><td class="n">${esc(x.seat)}</td><td>${esc(x.name)}</td><td class="n">${x.lab}</td><td class="n">${x.pc??'—'}</td></tr>`).join('');
+}
+$('#cellToggle').onclick=e=>{const c=$('#cell'),o=c.hidden;c.hidden=!o;e.target.setAttribute('aria-expanded',o);e.target.textContent=o?'Close seating tools':'Open seating tools';if(o){fillCfg();drawCell()}};
+
+document.querySelectorAll('[data-print]').forEach(bt=>bt.onclick=()=>{
+  const lab=+bt.dataset.print,a=A[cur],b=a.b,L=a.list.filter(x=>x.lab===lab);const m=new Map();L.forEach(x=>x.pc!=null&&m.set(x.pc,x.seat));
+  $('#printArea').innerHTML=`<div class="pn"><h1>Lab ${lab} · Seating arrangement</h1><div class="meta"><b>${esc(b.code)} — ${esc(b.name)}</b><br>Batch ${esc(b.batch)} · ${esc(b.day)}, ${esc(b.date)} · ${esc(b.time)} · ${L.length} students<br>Gujarat University Practical Examination · L J College of Computer Applications</div>
+  ${lab===18?svg18(m):svg19(m)}<div class="cols"><table><thead><tr><th>Seat no.</th><th>Name</th><th>PC</th></tr></thead><tbody>${L.map(x=>`<tr><td>${esc(x.seat)}</td><td>${esc(x.name)}</td><td><b>${x.pc??'—'}</b></td></tr>`).join('')}</tbody></table></div></div>`;
+  document.body.classList.add('pcell');try{window.print()}catch(e){}setTimeout(()=>document.body.classList.remove('pcell'),1500);
+});
+async function copy(t,btn){try{await navigator.clipboard.writeText(t);const o=btn.textContent;btn.textContent='Copied';setTimeout(()=>btn.textContent=o,1500)}catch(e){btn.textContent='Copy blocked here'}}
+$('#copyCsv').onclick=e=>{const a=A[cur];copy(['Seat No,Name,Lab,PC',...a.list.map(x=>`${x.seat},"${x.name}",Lab ${x.lab},${x.pc??''}`)].join('\n'),e.target)};
+$('#copyJson').onclick=e=>copy(JSON.stringify(DATA),e.target);
+$('#dl').onclick=()=>{
+  const html='<!DOCTYPE html>\n'+document.documentElement.outerHTML
+    .replace(/(<script id="examdata" type="application\/json">)[\s\S]*?(<\/script>)/,(m,a,b)=>a+JSON.stringify(DATA).replace(/</g,'\\u003c')+b)
+    .replace(/(<script id="labconfig" type="application\/json">)[\s\S]*?(<\/script>)/,(m,a,b)=>a+JSON.stringify(CFG)+b)
+    .replace(/<div id="printArea">[\s\S]*?<\/div>\s*(?=<script id="examdata")/,'<div id="printArea"></div>\n');
+  try{const u=URL.createObjectURL(new Blob([html],{type:'text/html'}));const l=document.createElement('a');l.href=u;l.download='index.html';document.body.appendChild(l);l.click();l.remove();
+    $('#upMsg').textContent='index.html downloaded. Upload it to your GitHub Pages repo to publish for students.'}catch(e){$('#upMsg').textContent='Download is blocked in this preview. Open the page from GitHub Pages to download.'}
+};
+
+/* PDF upload: pdf.js loaded only when needed */
+function loadPdfJs(){return window.pdfjsLib?Promise.resolve():new Promise((ok,no)=>{const s=document.createElement('script');s.src='https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js';s.onload=()=>{pdfjsLib.GlobalWorkerOptions.workerSrc='https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.worker.min.js';ok()};s.onerror=no;document.head.appendChild(s)})}
+const tc=s=>s.toLowerCase().replace(/\b\w/g,c=>c.toUpperCase());
+$('#pdf').addEventListener('change',async e=>{
+  const f=e.target.files[0];if(!f)return;const msg=$('#upMsg');msg.textContent='Reading PDF…';
+  try{await loadPdfJs();const doc=await pdfjsLib.getDocument({data:new Uint8Array(await f.arrayBuffer())}).promise;
+    const map=new Map();let title='';
+    for(let n=1;n<=doc.numPages;n++){msg.textContent=`Reading page ${n} of ${doc.numPages}…`;
+      const it=(await (await doc.getPage(n)).getTextContent()).items.map(i=>({s:i.str.trim(),x:i.transform[4]})).filter(i=>i.s);
+      const all=it.map(i=>i.s).join('\n');if(!/ATTENDANCE SHEET/.test(all))continue;
+      const g=r=>(all.match(r)||[])[1]||'';
+      const subj=it.find(i=>/^\S+ — /.test(i.s))?.s||'Subject',[code,...nm]=subj.split(' — ');
+      const batch=g(/BATCH: (\S+)/),time=it.find(i=>/^\d{1,2}:\d{2}\s*[AP]M/.test(i.s))?.s||'';
+      const sem=g(/SEMESTER (\d+)/);title=title||`B.S. (BCA) Semester ${sem} · Practical Exam ${tc(g(/PRACTICALS (\w+ \d{4})/))}`;
+      const k=code+'|'+batch;if(!map.has(k))map.set(k,{sem,code,name:tc(nm.join(' — ')).replace(/ Using /g,' using ').replace(/ Practical$/,''),batch,time,day:tc(g(/DAY: (\w+)/)),date:tc(g(/DATE: ([^\n]+)/)),s:[],seen:new Set()});
+      const B=map.get(k);
+      for(let j=0;j<it.length-1;j++){if(/^\d{1,3}$/.test(it[j].s)&&it[j].x<60&&/^\d{3,6}$/.test(it[j+1].s)&&Math.abs(it[j+1].x-79)<8){
+        const seat=it[j+1].s;let nmz=[],q=j+2;while(q<it.length&&it[q].x>110&&it[q].x<300&&!/^(TOTAL|Page|GUJARAT|B\.S\.|NAME &|SUBJECT)/.test(it[q].s)){nmz.push(it[q].s);q++}
+        if(!B.seen.has(seat)&&nmz.length){B.seen.add(seat);B.s.push([seat,nmz.join(' ')])}}}}
+    const batches=[...map.values()].map(({seen,...b})=>b);
+    if(!batches.length)throw new Error('No attendance sheets found');
+    DATA={title,batches};A=alloc();cur=0;drawCell();
+    msg.textContent=`Loaded ${batches.length} batches, ${batches.reduce((t,b)=>t+b.s.length,0)} students. Check the batches above, then download the updated page.`;
+  }catch(err){msg.textContent='Could not read this PDF: '+err.message}
+});
+
+
+}
+</script>
+</body></html>
